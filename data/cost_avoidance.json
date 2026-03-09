@@ -1,0 +1,10 @@
+{
+  "total_potential_savings": 0.0,
+  "recommendations_by_type": [
+    {
+      "type": "Underutilization",
+      "count": 2,
+      "savings": 0.0
+    }
+  ]
+}

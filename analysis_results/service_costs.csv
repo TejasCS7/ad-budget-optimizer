@@ -1,0 +1,26 @@
+Service,Cost ($)
+Cloud Dataproc,104540.0
+Pub/Sub,128868.0
+BigQuery,97999.0
+Cloud Endpoints,113135.0
+Cloud Spanner,89284.0
+Cloud Run,24802.0
+Cloud CDN,141423.0
+Cloud VPN,100646.0
+Firestore,105442.0
+Compute Engine,24280.0
+AI Platform,18378.0
+Cloud Interconnect,92474.0
+Cloud Build,135181.0
+Cloud Armor,98931.0
+Cloud Load Balancing,98830.0
+Dataflow,14967.0
+Cloud VPC,98099.0
+Cloud NAT,118604.0
+Kubernetes Engine,19618.0
+Cloud Functions,17199.0
+Cloud SQL,101204.0
+Cloud Memorystore,104688.0
+Container Registry,85374.0
+Cloud Storage,117473.0
+Cloud Data Fusion,83776.0

@@ -1,0 +1,302 @@
+[
+  {
+    "resource_id": "ec2-90638",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with ec2-90638 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 178.08396297354338
+  },
+  {
+    "resource_id": "lambda-31462",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance lambda-31462 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 419.52160357376755
+  },
+  {
+    "resource_id": "lambda-85895",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource lambda-85895 is underutilized with only 12% CPU and 18% memory usage on average.",
+    "estimated_savings": 150.1373065279597
+  },
+  {
+    "resource_id": "rds-78144",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance rds-78144 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 171.70621512697065
+  },
+  {
+    "resource_id": "elasticache-25225",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource elasticache-25225 is underutilized with only 1% CPU and 18% memory usage on average.",
+    "estimated_savings": 109.3480364542312
+  },
+  {
+    "resource_id": "elasticache-95432",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource elasticache-95432 is underutilized with only 4% CPU and 20% memory usage on average.",
+    "estimated_savings": 45.78392387189803
+  },
+  {
+    "resource_id": "ec2-18647",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with ec2-18647 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 123.05597829236677
+  },
+  {
+    "resource_id": "elasticache-61084",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance elasticache-61084 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 298.877104544157
+  },
+  {
+    "resource_id": "elasticache-86604",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance elasticache-86604 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 189.19201188914803
+  },
+  {
+    "resource_id": "elasticache-54101",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with elasticache-54101 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 92.34825784157366
+  },
+  {
+    "resource_id": "lambda-81743",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance lambda-81743 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 216.7880551563319
+  },
+  {
+    "resource_id": "rds-71939",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with rds-71939 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 102.88202381038705
+  },
+  {
+    "resource_id": "lambda-14822",
+    "recommendation_type": "Reserved instance opportunity",
+    "description": "Instance lambda-14822 has been running consistently. Consider purchasing a reserved instance to save costs.",
+    "estimated_savings": 206.7179206528844
+  },
+  {
+    "resource_id": "ec2-55706",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance ec2-55706 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 250.73431646933955
+  },
+  {
+    "resource_id": "rds-55991",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource rds-55991 is underutilized with only 5% CPU and 10% memory usage on average.",
+    "estimated_savings": 146.12176492700144
+  },
+  {
+    "resource_id": "rds-22441",
+    "recommendation_type": "Idle resource",
+    "description": "Resource rds-22441 has been idle for 7 days. Consider terminating this resource.",
+    "estimated_savings": 251.86410170622085
+  },
+  {
+    "resource_id": "elasticache-84894",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource elasticache-84894 is underutilized with only 10% CPU and 5% memory usage on average.",
+    "estimated_savings": 298.4155657796531
+  },
+  {
+    "resource_id": "lambda-58980",
+    "recommendation_type": "Idle resource",
+    "description": "Resource lambda-58980 has been idle for 18 days. Consider terminating this resource.",
+    "estimated_savings": 358.161415169202
+  },
+  {
+    "resource_id": "lambda-91582",
+    "recommendation_type": "Idle resource",
+    "description": "Resource lambda-91582 has been idle for 21 days. Consider terminating this resource.",
+    "estimated_savings": 183.48987424676054
+  },
+  {
+    "resource_id": "ec2-20512",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance ec2-20512 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 186.87476392272038
+  },
+  {
+    "resource_id": "rds-66279",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with rds-66279 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 79.71608606467387
+  },
+  {
+    "resource_id": "rds-41696",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with rds-41696 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 98.63713642019002
+  },
+  {
+    "resource_id": "elasticache-91013",
+    "recommendation_type": "Idle resource",
+    "description": "Resource elasticache-91013 has been idle for 9 days. Consider terminating this resource.",
+    "estimated_savings": 332.9092639619811
+  },
+  {
+    "resource_id": "rds-84811",
+    "recommendation_type": "Reserved instance opportunity",
+    "description": "Instance rds-84811 has been running consistently. Consider purchasing a reserved instance to save costs.",
+    "estimated_savings": 556.629139830043
+  },
+  {
+    "resource_id": "rds-51546",
+    "recommendation_type": "Idle resource",
+    "description": "Resource rds-51546 has been idle for 12 days. Consider terminating this resource.",
+    "estimated_savings": 79.48963395759792
+  },
+  {
+    "resource_id": "lambda-14473",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with lambda-14473 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 70.21589100092216
+  },
+  {
+    "resource_id": "ec2-76238",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance ec2-76238 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 482.59478530680116
+  },
+  {
+    "resource_id": "lambda-76226",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with lambda-76226 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 129.72327864854523
+  },
+  {
+    "resource_id": "elasticache-20375",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with elasticache-20375 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 121.59955915740261
+  },
+  {
+    "resource_id": "rds-77052",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with rds-77052 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 198.08914417915767
+  },
+  {
+    "resource_id": "elasticache-23009",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance elasticache-23009 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 159.52009262556527
+  },
+  {
+    "resource_id": "elasticache-58565",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance elasticache-58565 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 423.7072733993845
+  },
+  {
+    "resource_id": "elasticache-24525",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance elasticache-24525 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 345.4592364376863
+  },
+  {
+    "resource_id": "rds-68979",
+    "recommendation_type": "Idle resource",
+    "description": "Resource rds-68979 has been idle for 14 days. Consider terminating this resource.",
+    "estimated_savings": 96.30572878717481
+  },
+  {
+    "resource_id": "rds-82076",
+    "recommendation_type": "Storage optimization",
+    "description": "Storage associated with rds-82076 could be optimized by moving infrequently accessed data to cheaper storage tiers.",
+    "estimated_savings": 191.238929538321
+  },
+  {
+    "resource_id": "elasticache-66170",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource elasticache-66170 is underutilized with only 12% CPU and 8% memory usage on average.",
+    "estimated_savings": 95.43177232605403
+  },
+  {
+    "resource_id": "rds-35060",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance rds-35060 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 291.9136733313179
+  },
+  {
+    "resource_id": "lambda-45947",
+    "recommendation_type": "Idle resource",
+    "description": "Resource lambda-45947 has been idle for 22 days. Consider terminating this resource.",
+    "estimated_savings": 259.0559447294987
+  },
+  {
+    "resource_id": "ec2-43358",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource ec2-43358 is underutilized with only 2% CPU and 7% memory usage on average.",
+    "estimated_savings": 202.31788784002143
+  },
+  {
+    "resource_id": "lambda-74507",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource lambda-74507 is underutilized with only 7% CPU and 14% memory usage on average.",
+    "estimated_savings": 224.11063933627517
+  },
+  {
+    "resource_id": "elasticache-55568",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource elasticache-55568 is underutilized with only 8% CPU and 7% memory usage on average.",
+    "estimated_savings": 205.20025627195767
+  },
+  {
+    "resource_id": "elasticache-66765",
+    "recommendation_type": "Idle resource",
+    "description": "Resource elasticache-66765 has been idle for 30 days. Consider terminating this resource.",
+    "estimated_savings": 225.88735907409742
+  },
+  {
+    "resource_id": "ec2-78763",
+    "recommendation_type": "Idle resource",
+    "description": "Resource ec2-78763 has been idle for 9 days. Consider terminating this resource.",
+    "estimated_savings": 91.64442540827713
+  },
+  {
+    "resource_id": "elasticache-49213",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance elasticache-49213 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 412.4332549080026
+  },
+  {
+    "resource_id": "ec2-65752",
+    "recommendation_type": "Idle resource",
+    "description": "Resource ec2-65752 has been idle for 28 days. Consider terminating this resource.",
+    "estimated_savings": 183.2728970865265
+  },
+  {
+    "resource_id": "lambda-23678",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance lambda-23678 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 330.1978189837118
+  },
+  {
+    "resource_id": "ec2-76519",
+    "recommendation_type": "Underutilized resource",
+    "description": "Resource ec2-76519 is underutilized with only 8% CPU and 14% memory usage on average.",
+    "estimated_savings": 84.6038811652713
+  },
+  {
+    "resource_id": "rds-72413",
+    "recommendation_type": "Right-sizing opportunity",
+    "description": "Instance rds-72413 is oversized. Consider downsizing to a smaller instance type to save costs.",
+    "estimated_savings": 376.6311838064088
+  },
+  {
+    "resource_id": "elasticache-67610",
+    "recommendation_type": "Reserved instance opportunity",
+    "description": "Instance elasticache-67610 has been running consistently. Consider purchasing a reserved instance to save costs.",
+    "estimated_savings": 168.8128685940694
+  },
+  {
+    "resource_id": "ec2-10141",
+    "recommendation_type": "Idle resource",
+    "description": "Resource ec2-10141 has been idle for 15 days. Consider terminating this resource.",
+    "estimated_savings": 356.2988664164771
+  }
+]

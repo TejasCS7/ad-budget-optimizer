@@ -1,0 +1,14 @@
+[
+  {
+    "resource_name": "unknown",
+    "recommendation_type": "Underutilization",
+    "description": "Resource unknown is underutilized with only 10.7% CPU and 0.0% memory usage on average. Consider downsizing or shutting down.",
+    "estimated_savings": 0.0
+  },
+  {
+    "resource_name": "unknown",
+    "recommendation_type": "Underutilization",
+    "description": "Resource unknown is underutilized with only 17.4% CPU and 0.0% memory usage on average. Consider downsizing or shutting down.",
+    "estimated_savings": 0.0
+  }
+]

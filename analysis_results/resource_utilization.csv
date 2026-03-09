@@ -1,0 +1,1001 @@
+Resource ID,Service,Region,CPU Utilization (%),Memory Utilization (%)
+res-ST6BAJ2N,Cloud Dataproc,europe-north1,92.72,70.42
+res-TYGNR0RV,Pub/Sub,europe-west1,37.78,46.8
+res-S3I9C869,BigQuery,southamerica-east1,82.54,59.47
+res-1RY9BZ6G,Cloud Endpoints,us-central1,86.68,97.63
+res-S3HQYIZ2,Cloud Spanner,asia-southeast1,82.95,21.58
+res-MWGCR6VT,Cloud Run,europe-north1,32.36,95.15
+res-FSWKHTQW,Cloud CDN,europe-west1,12.21,62.31
+res-S7I6Z6JD,Cloud Run,asia-southeast1,59.18,6.07
+res-U3CCWT2L,Cloud VPN,northamerica-northeast1,36.67,9.41
+res-4DX4UZEY,Firestore,australia-southeast1,96.4,52.4
+res-JAL9EY6P,Compute Engine,europe-west1,68.28,26.56
+res-B4GZM2Q6,AI Platform,europe-west1,12.91,5.41
+res-012HZFAA,Cloud Interconnect,us-central1,53.93,14.51
+res-ELZMGAPV,Pub/Sub,asia-east1,73.72,1.94
+res-XACLYR7O,Cloud CDN,us-east1,43.57,32.42
+res-O0Y1GSUY,AI Platform,asia-east1,47.61,86.01
+res-S3LT44XO,Cloud Build,asia-east1,93.56,2.89
+res-4FELBDAQ,Cloud Armor,us-east1,98.66,51.52
+res-8DBLI7MV,Pub/Sub,asia-southeast1,20.25,49.89
+res-KI6SEH8K,Cloud VPN,southamerica-east1,71.48,83.84
+res-QTQQHAC7,Pub/Sub,southamerica-east1,55.53,76.7
+res-4F4ZI2VT,Firestore,australia-southeast1,78.9,60.38
+res-EJ3TCI72,Compute Engine,northamerica-northeast1,22.41,61.79
+res-27V25S4F,Cloud VPN,us-central1,97.47,35.99
+res-T91EICVM,Cloud Load Balancing,southamerica-east1,65.57,42.91
+res-251A50KH,Cloud Armor,europe-north1,27.7,72.18
+res-3JSZVG7Z,Cloud Spanner,europe-west3,89.39,91.02
+res-5O0LZKYC,BigQuery,europe-north1,63.32,46.75
+res-PGHLRRI4,Cloud Load Balancing,northamerica-northeast1,62.15,16.46
+res-E5DZLWUA,Dataflow,northamerica-northeast1,63.68,9.91
+res-A6LFJNRY,Compute Engine,southamerica-east1,67.5,76.78
+res-CWFW5Z7I,Cloud Dataproc,australia-southeast1,23.65,80.19
+res-UEL2KJBD,Cloud VPC,us-west1,66.82,57.94
+res-2NWIUO2C,Cloud Load Balancing,asia-east1,72.08,28.06
+res-TDYG7ESV,Cloud NAT,europe-north1,19.59,95.71
+res-66L7XN4J,AI Platform,europe-west1,5.7,31.59
+res-SG6WQFX8,Cloud Armor,us-west1,44.97,13.16
+res-6EL50YPV,Cloud CDN,europe-north1,84.06,47.12
+res-ALHVTEHO,Kubernetes Engine,us-east1,49.67,26.17
+res-Y3DP4TQK,Cloud Run,us-west1,4.03,16.21
+res-XGSQU6G9,Dataflow,europe-west1,30.13,51.99
+res-JYW9QXTH,Cloud Functions,europe-west3,31.07,40.3
+res-M0XOPAGW,Cloud Armor,australia-southeast1,45.3,95.77
+res-HLWAGRJX,Pub/Sub,us-east1,5.46,98.89
+res-TH2HV714,Firestore,europe-west3,57.12,76.38
+res-NGNWFF0O,Pub/Sub,asia-northeast1,62.01,51.31
+res-UB3MG63E,Cloud NAT,us-west1,99.71,0.93
+res-P0IB37XB,Cloud Spanner,asia-southeast1,95.28,57.91
+res-8DMDOAEB,Cloud Load Balancing,southamerica-east1,59.72,17.93
+res-ZWIM5IQO,Cloud Load Balancing,southamerica-east1,7.86,24.27
+res-ND973JKK,Cloud SQL,us-east1,98.05,41.43
+res-RMU6GKFR,Cloud Memorystore,asia-east1,30.7,10.91
+res-4DS5ZYPH,Cloud Run,us-central1,19.26,8.78
+res-5K3QHZV3,Cloud Functions,asia-southeast1,68.32,2.37
+res-N3JA77XL,Compute Engine,asia-northeast1,76.61,96.05
+res-SSBP7G7A,BigQuery,asia-east1,29.67,96.85
+res-8EKE64Y9,Cloud Spanner,us-central1,55.96,8.8
+res-5JQE0V7N,Container Registry,us-west1,54.59,42.02
+res-IGDCS3TU,Cloud Load Balancing,europe-north1,15.27,94.05
+res-UPEK7TGF,Cloud Armor,europe-west3,88.22,64.11
+res-Q31L0E0M,Cloud Interconnect,us-central1,68.3,65.19
+res-3DE1XB74,Cloud SQL,asia-northeast1,91.67,72.89
+res-WRHTSLS8,Cloud Endpoints,europe-west1,74.75,64.91
+res-YAJ9RWIJ,Cloud Memorystore,us-east1,67.13,85.12
+res-J1A4NFH8,Cloud VPN,us-east1,32.32,14.03
+res-EALEFOKP,Compute Engine,us-west1,46.3,93.62
+res-WN4BM9FD,BigQuery,australia-southeast1,99.56,53.42
+res-TATL6NKT,Cloud NAT,asia-southeast1,35.67,78.98
+res-OJK06WNM,Container Registry,europe-west3,0.17,34.07
+res-ASTO68FD,Cloud Dataproc,southamerica-east1,97.14,54.14
+res-F3P3S9SJ,Cloud Armor,europe-north1,24.22,20.83
+res-R96K0UAA,Dataflow,southamerica-east1,21.65,16.41
+res-UF72S2ZA,Cloud Build,us-central1,48.26,26.13
+res-SPITPRK0,Compute Engine,us-central1,64.54,62.33
+res-KENC5DI4,Cloud Interconnect,europe-north1,14.87,73.22
+res-N4DACW72,Cloud CDN,asia-southeast1,58.59,56.39
+res-UMDNFSOR,AI Platform,us-central1,62.22,76.15
+res-PAQEKYLT,Container Registry,europe-west1,40.49,63.72
+res-7WNF8X7W,Cloud VPC,asia-east1,8.38,45.3
+res-183YWOLN,Cloud Armor,europe-west1,83.58,21.8
+res-QZSVFSSA,Cloud Spanner,southamerica-east1,7.74,32.63
+res-ACEAM0OK,Cloud Dataproc,australia-southeast1,69.75,67.91
+res-S463U44F,Cloud Memorystore,europe-west1,53.21,24.7
+res-1MJM7FDN,Cloud CDN,europe-west3,0.15,73.37
+res-5ZMFEUSN,Cloud VPN,southamerica-east1,17.81,79.33
+res-0XZC95XI,Cloud Interconnect,us-east1,48.02,36.94
+res-UYX9HR56,Cloud Build,us-east1,99.31,49.17
+res-DJA0J2HT,Container Registry,us-east1,43.51,62.0
+res-YFTXHZ6V,Cloud VPC,us-west1,53.93,12.52
+res-IF612JJD,Cloud Run,us-east1,14.82,44.84
+res-P48QXSH3,Cloud Build,southamerica-east1,2.24,9.65
+res-DMQNKYQI,Container Registry,europe-west3,74.51,0.51
+res-W17TJLS5,Cloud SQL,northamerica-northeast1,97.03,1.48
+res-Y743O1KJ,Cloud Endpoints,northamerica-northeast1,69.4,27.67
+res-UOBIS97Y,Cloud Run,asia-northeast1,9.36,66.82
+res-IPSRXLS0,Cloud Spanner,europe-west1,24.73,11.63
+res-028HLTIJ,Cloud NAT,europe-west1,92.06,55.33
+res-NOJL21YR,Cloud Functions,asia-east1,56.82,65.99
+res-IPXAPWCU,Cloud Run,southamerica-east1,88.6,1.48
+res-3MIS5OW4,Firestore,asia-northeast1,35.52,38.97
+res-4AA89AW0,Cloud Storage,northamerica-northeast1,95.36,86.53
+res-50ENK9SD,Cloud Load Balancing,southamerica-east1,32.05,19.1
+res-EL6QGI8H,Cloud VPC,europe-north1,43.21,68.35
+res-I30ERORH,Compute Engine,northamerica-northeast1,32.28,84.95
+res-WZAXU5QI,Cloud CDN,us-west1,60.91,22.03
+res-BPP2I4JY,Cloud Spanner,asia-east1,75.38,12.43
+res-SXTAFMSQ,Cloud CDN,asia-southeast1,45.44,58.32
+res-6QQFCS6P,Kubernetes Engine,southamerica-east1,48.49,79.99
+res-3XQFDWRL,Pub/Sub,us-east1,53.57,54.26
+res-332C4VUK,BigQuery,europe-north1,7.93,58.75
+res-9BI125KP,Compute Engine,australia-southeast1,59.0,10.81
+res-WSIQKZD2,Cloud SQL,northamerica-northeast1,97.7,32.34
+res-S9RSLPXV,Cloud VPC,us-central1,3.71,74.27
+res-LHYKHUU8,Compute Engine,us-west1,95.19,7.84
+res-M8RGW39R,Cloud Storage,europe-west3,13.08,0.58
+res-LXFL51RN,Cloud Dataproc,europe-west1,87.46,12.53
+res-QW1X0I92,Compute Engine,asia-east1,20.38,81.34
+res-ZRV6SYR0,Cloud Functions,asia-east1,61.98,47.25
+res-DYNXWF06,Cloud Storage,us-west1,78.11,49.2
+res-4GSM5UB0,Cloud Load Balancing,us-west1,46.41,97.44
+res-5YOKEQSZ,Cloud Armor,us-east1,1.34,40.77
+res-FJ60VPX8,Cloud VPC,northamerica-northeast1,82.75,72.53
+res-IE6CLT4T,Cloud Build,us-west1,84.02,10.6
+res-42IIGA5O,BigQuery,us-west1,77.93,82.64
+res-R88AAWSC,BigQuery,us-east1,56.02,94.9
+res-3INHYCC5,Firestore,europe-north1,29.46,51.03
+res-CX98PG3J,Cloud CDN,asia-southeast1,89.13,2.68
+res-JI5I18V9,Cloud Storage,europe-west1,60.89,34.97
+res-BVU9L5PE,Dataflow,europe-west1,76.25,35.21
+res-BI1A8DVI,Cloud Memorystore,europe-west1,73.05,60.61
+res-A6QRE83W,Compute Engine,europe-west1,16.18,49.56
+res-IVCT1BUF,Cloud Data Fusion,southamerica-east1,2.21,98.03
+res-BX65RY02,AI Platform,northamerica-northeast1,28.89,13.96
+res-FNMVRLU5,Cloud SQL,asia-southeast1,99.27,57.33
+res-K3BCF3R1,Firestore,asia-east1,59.22,56.06
+res-5DH5XK7R,Cloud VPN,asia-northeast1,86.76,39.16
+res-OIFGN9S6,Cloud CDN,australia-southeast1,37.12,15.38
+res-QFCBS0OP,Cloud Storage,southamerica-east1,70.54,72.19
+res-HH25CATI,Cloud Armor,us-west1,88.75,93.94
+res-R75ZLOMH,Cloud Memorystore,us-central1,49.21,8.33
+res-D8Z8BVYA,Cloud Storage,europe-west1,80.93,21.64
+res-NIS6F5IW,Cloud Functions,europe-west3,92.54,97.74
+res-9DJ03H48,Container Registry,asia-east1,43.96,53.32
+res-3SQHP1DE,Cloud Armor,europe-west1,49.06,85.71
+res-07FYPZ25,Kubernetes Engine,europe-west3,23.43,74.89
+res-51VG0KX4,Kubernetes Engine,asia-northeast1,81.13,53.15
+res-EBIEIX2P,Cloud Data Fusion,europe-north1,58.21,86.88
+res-6ACV3TGJ,Container Registry,asia-east1,49.47,92.47
+res-6TMZ7XGI,Cloud Interconnect,us-central1,64.51,55.66
+res-ND8F0M4A,Cloud Run,asia-east1,9.11,91.81
+res-KEQ8NILK,Dataflow,southamerica-east1,49.39,55.98
+res-XQ207VHQ,Cloud Data Fusion,asia-southeast1,61.17,60.41
+res-SJ11891I,Cloud CDN,asia-southeast1,11.67,6.75
+res-H19C9MGQ,Firestore,australia-southeast1,65.78,49.37
+res-XIM3O9P0,Pub/Sub,asia-northeast1,47.26,32.4
+res-05LVI8W6,Cloud Data Fusion,asia-east1,75.63,26.47
+res-X8HLQJGR,Kubernetes Engine,southamerica-east1,12.48,86.83
+res-NG4EDZQN,Compute Engine,asia-east1,42.37,10.16
+res-AK01OOOD,Cloud Build,asia-northeast1,61.56,43.96
+res-X0MRQ1EA,Pub/Sub,us-west1,42.92,44.41
+res-QC42LBFL,Cloud Interconnect,europe-north1,72.64,5.69
+res-VK89NCIB,AI Platform,asia-east1,53.92,87.64
+res-KH6Q1KUH,Cloud Build,europe-west1,57.46,77.24
+res-R4MY6SNT,AI Platform,australia-southeast1,72.28,1.07
+res-ZOGT34FS,Kubernetes Engine,us-west1,76.93,36.58
+res-F9SA2UW2,Firestore,us-west1,12.4,54.56
+res-PEEXNBZM,Cloud Endpoints,europe-north1,79.35,87.01
+res-GTEJU4UK,Cloud NAT,northamerica-northeast1,5.93,62.48
+res-WFOF16UH,Cloud Load Balancing,europe-west3,76.92,85.55
+res-2SCCW6WM,Pub/Sub,southamerica-east1,8.5,97.79
+res-QD3IBKRP,Cloud Run,australia-southeast1,61.54,32.76
+res-86KNN8SR,AI Platform,europe-west3,68.9,78.67
+res-1055YKL2,Cloud VPN,asia-northeast1,37.37,52.97
+res-WAAIIIM2,Cloud VPC,asia-east1,91.24,32.24
+res-F1AKU3HS,Cloud Build,us-east1,57.55,24.88
+res-GL3BFL4Z,Cloud Interconnect,asia-southeast1,99.65,0.11
+res-4ZVRCGH1,Cloud Functions,europe-west3,83.66,66.91
+res-VH7R6G7G,Cloud VPC,europe-west1,53.13,5.13
+res-IO7OE2QW,Cloud NAT,asia-east1,11.45,18.5
+res-HI37MWQ9,Firestore,us-east1,75.4,25.97
+res-XXMU8Z57,Compute Engine,asia-east1,94.98,41.46
+res-G8DQRSLB,Kubernetes Engine,europe-north1,71.19,48.74
+res-YB8GRSNJ,Cloud Functions,europe-north1,53.2,42.02
+res-Q18AS5C1,Dataflow,asia-northeast1,8.0,11.98
+res-NNEGV70F,Container Registry,asia-southeast1,65.74,16.9
+res-OGI8DBG9,Cloud NAT,southamerica-east1,0.45,17.79
+res-B4TR1ASK,Cloud Storage,us-central1,71.17,8.79
+res-3UA97I0E,Pub/Sub,europe-west1,24.38,21.32
+res-VTW7EGMW,Firestore,europe-west3,29.67,59.62
+res-2RR6XXID,Cloud VPC,asia-northeast1,25.09,27.26
+res-3JI3YHI8,BigQuery,asia-southeast1,79.92,34.61
+res-BZ5W9M5K,AI Platform,asia-northeast1,59.91,83.97
+res-F3AE7OUB,Cloud Memorystore,europe-north1,45.38,51.72
+res-359KKTUA,Cloud Spanner,southamerica-east1,58.98,64.55
+res-1MDPME6E,Cloud VPC,us-west1,3.02,62.51
+res-EWB6WO2A,BigQuery,us-east1,68.7,40.39
+res-AG72N60A,Cloud Build,us-central1,3.78,67.68
+res-GYU2G1O4,Cloud Endpoints,australia-southeast1,35.5,11.41
+res-X0KL98G2,Cloud Load Balancing,europe-north1,19.14,61.36
+res-HMB0HL0N,Compute Engine,europe-west1,67.77,0.87
+res-RL3ZN00U,Cloud Armor,asia-east1,47.88,61.95
+res-U7QQJ58L,Cloud Storage,europe-west1,53.88,17.8
+res-6B2CMM2G,Cloud Interconnect,europe-west1,78.62,96.73
+res-4TYSS5S3,Cloud Endpoints,asia-northeast1,43.45,69.03
+res-Y50DHQFX,Cloud Run,us-central1,81.9,53.13
+res-0EVT01ZJ,Container Registry,southamerica-east1,98.92,56.01
+res-BN0T44IH,Cloud Dataproc,asia-southeast1,82.61,97.65
+res-BPLHVSWK,Cloud Build,asia-southeast1,89.32,70.16
+res-7XIEH2GK,Pub/Sub,us-west1,2.97,63.12
+res-1J7E15GY,Cloud Run,southamerica-east1,54.32,14.47
+res-0N5EXOOX,Cloud NAT,asia-southeast1,92.88,74.97
+res-BUSP3LSD,Dataflow,asia-southeast1,88.97,30.12
+res-0564S9TF,Cloud Storage,us-east1,32.38,33.94
+res-43HSMX9Z,Cloud SQL,asia-northeast1,65.79,61.6
+res-ON0OFWM0,Cloud VPN,asia-southeast1,36.04,73.63
+res-736OPXF9,Cloud Run,australia-southeast1,54.59,9.18
+res-FQYG4I9V,Cloud CDN,us-west1,7.33,92.83
+res-95M0B8PU,Cloud Run,asia-east1,78.83,83.98
+res-YQ03U4NW,BigQuery,australia-southeast1,17.79,85.61
+res-3ECMMHD3,Cloud Armor,asia-east1,38.05,9.48
+res-YDYYGRBW,Cloud Armor,us-west1,46.47,46.44
+res-T4P2WKQB,Cloud CDN,australia-southeast1,29.77,58.97
+res-KA8S76JP,Cloud Dataproc,asia-northeast1,26.96,78.62
+res-HUV1NEIA,Cloud VPN,us-central1,44.11,63.35
+res-TMUUSOKX,Cloud Memorystore,australia-southeast1,8.77,37.92
+res-SF4TOUWB,Cloud Spanner,asia-northeast1,13.61,33.39
+res-M10NG09Z,Compute Engine,us-east1,64.56,81.23
+res-LHH3C6YV,Cloud VPC,europe-west3,51.03,1.84
+res-NCB7MZNO,Cloud NAT,us-east1,68.78,27.66
+res-NPBLNHIG,Cloud Run,europe-west1,30.4,68.73
+res-82OZQF0P,Cloud Interconnect,europe-west1,73.04,7.02
+res-YHWPU7BD,Cloud NAT,asia-northeast1,96.9,91.73
+res-X5BAACYY,Cloud Functions,us-west1,5.5,31.02
+res-WM0B0C31,Cloud Data Fusion,asia-east1,43.49,25.0
+res-FCXPJQYL,Cloud Interconnect,europe-west1,11.9,67.98
+res-38ISYK8S,Cloud Spanner,us-west1,2.68,88.7
+res-E8NJ0KAF,Cloud VPN,us-east1,93.59,69.43
+res-1OOHFVAM,Firestore,asia-northeast1,46.83,38.33
+res-A9LFGMQ4,Cloud Storage,northamerica-northeast1,58.13,46.11
+res-PDEQJ7U4,Cloud Load Balancing,asia-northeast1,16.34,95.4
+res-LWGX075A,Cloud Dataproc,southamerica-east1,7.35,60.67
+res-65HI6BOX,Cloud Load Balancing,us-east1,63.29,2.7
+res-IOPJEVUT,AI Platform,europe-west1,8.55,52.81
+res-AQX7XE3J,Cloud Load Balancing,us-west1,5.13,74.47
+res-O0TIM29P,Container Registry,asia-east1,51.38,64.92
+res-3JKQG3E4,Firestore,us-central1,36.35,48.36
+res-TDS8CF7O,Cloud Storage,asia-east1,44.68,72.15
+res-KSGEF76B,Cloud Load Balancing,us-west1,0.06,26.34
+res-7HPPI6FR,Cloud Run,europe-west1,58.16,83.44
+res-R357HHSJ,BigQuery,us-east1,65.62,2.46
+res-VVSWUAAE,Cloud VPC,us-central1,92.77,41.13
+res-5YX2EPSC,Cloud Build,europe-west1,81.75,33.75
+res-URCNWFQT,Container Registry,southamerica-east1,73.31,17.42
+res-BUIL1EJV,Cloud Spanner,asia-east1,21.38,42.53
+res-VH870SCG,Cloud Functions,asia-southeast1,88.59,93.78
+res-QKN93IUQ,Cloud Functions,asia-southeast1,35.7,67.45
+res-BZBXUZYI,Pub/Sub,australia-southeast1,62.25,99.81
+res-8OXJAS77,Container Registry,us-west1,41.92,18.62
+res-4IJ5Z6XM,Cloud CDN,australia-southeast1,67.64,95.66
+res-4RM5Q210,Cloud CDN,asia-northeast1,3.75,27.96
+res-K36OUS3E,Cloud Dataproc,europe-west1,44.35,6.1
+res-ZCBXMI9R,Cloud Interconnect,us-central1,81.41,14.64
+res-B8DX6CAK,Cloud Build,northamerica-northeast1,78.94,83.01
+res-H2ADSWPM,Cloud Build,europe-west1,19.59,92.69
+res-Z6YLMLP0,Cloud Run,asia-southeast1,51.91,4.78
+res-A1U5Y9Z5,Cloud VPC,europe-west3,40.42,70.42
+res-RD9ZXRO7,Cloud Functions,us-west1,8.92,70.83
+res-X4V3GS0X,Cloud Dataproc,us-east1,33.56,71.15
+res-QZVTIOPY,Cloud Storage,asia-east1,17.08,91.07
+res-V8M6PWQA,Container Registry,asia-southeast1,18.2,26.03
+res-3ZENSZLY,Cloud Memorystore,asia-southeast1,32.11,36.38
+res-RN9QSQUX,Cloud Functions,europe-west1,68.3,88.53
+res-HZFHS19U,Cloud Load Balancing,asia-southeast1,32.51,19.15
+res-RMKORSAL,Cloud Run,europe-west1,4.02,94.8
+res-SRHDS40W,Pub/Sub,southamerica-east1,6.62,2.48
+res-4TY3J9IY,Cloud SQL,us-central1,74.25,80.49
+res-A8ISV5AK,Firestore,europe-west3,50.29,51.26
+res-C2XM3T1J,Dataflow,asia-east1,85.18,32.81
+res-YO1RR5X7,AI Platform,europe-west1,63.73,82.35
+res-JZACY5C6,Cloud Build,asia-east1,40.52,68.48
+res-D21R9SB1,Cloud Storage,europe-west3,9.69,65.3
+res-WU10MTCT,BigQuery,southamerica-east1,84.06,56.96
+res-9VSL8AKL,Cloud CDN,asia-southeast1,71.14,94.07
+res-XQ2SNANY,Cloud SQL,europe-north1,77.45,1.08
+res-DM1O00MA,Compute Engine,asia-northeast1,32.21,24.58
+res-1KZU3DQJ,Cloud CDN,us-east1,66.09,22.93
+res-J34Y24JL,Cloud NAT,europe-west1,68.48,73.0
+res-88VX0F0Q,Pub/Sub,asia-northeast1,4.46,99.8
+res-0C0LFDHN,Cloud Interconnect,asia-southeast1,29.11,28.36
+res-PN87VCFD,Cloud CDN,europe-north1,20.74,98.76
+res-J5Y0L80C,Cloud Run,us-central1,60.35,81.87
+res-WYVJMQ5V,Cloud Endpoints,southamerica-east1,40.15,7.95
+res-46F0DI7D,Cloud Functions,australia-southeast1,99.65,64.13
+res-AUBOWRG6,Pub/Sub,southamerica-east1,26.2,39.45
+res-V6XDWUHS,Cloud Build,us-west1,98.89,90.96
+res-A2IYLGCP,Cloud Build,asia-southeast1,22.8,42.14
+res-YM61GD4T,AI Platform,asia-northeast1,13.03,88.6
+res-B1KP68K8,Cloud Functions,asia-southeast1,38.88,59.1
+res-456UVDXI,Cloud Build,asia-east1,8.42,45.09
+res-N5X9BFE3,AI Platform,asia-east1,17.84,37.57
+res-919DA5VW,Cloud Dataproc,europe-north1,20.21,93.53
+res-DE1PLN2D,Cloud NAT,southamerica-east1,73.18,60.63
+res-ZVWW1WO8,BigQuery,asia-east1,69.14,13.82
+res-OXE22REJ,Cloud Endpoints,asia-east1,38.52,27.02
+res-ILI945FI,Cloud Run,australia-southeast1,39.06,68.85
+res-MDO55NUJ,Cloud Run,europe-north1,26.96,61.26
+res-XRQLR0TM,BigQuery,us-west1,75.97,35.59
+res-VP7PCV8U,Cloud Endpoints,australia-southeast1,1.26,40.65
+res-1JUX8LS9,Cloud Functions,us-central1,84.66,59.16
+res-PVXWL5C0,Dataflow,us-central1,95.91,89.27
+res-1YJWKW8I,Cloud CDN,europe-north1,61.25,52.83
+res-G71C069R,Pub/Sub,europe-west1,31.52,46.67
+res-39FWQC69,Cloud Storage,europe-north1,31.48,80.03
+res-3PG1IW3C,Container Registry,asia-east1,78.41,51.91
+res-PJBYZUOO,Cloud Dataproc,us-east1,20.6,1.99
+res-67NUV63U,Pub/Sub,europe-north1,29.61,41.17
+res-5QMXZ068,Pub/Sub,asia-southeast1,92.1,60.77
+res-DJYS3EO0,Cloud Build,europe-north1,60.01,78.71
+res-K8RTFPZB,Firestore,asia-northeast1,68.87,77.27
+res-LMD14FLO,Cloud Load Balancing,europe-north1,98.14,55.84
+res-1L3R61L2,Cloud Storage,northamerica-northeast1,84.63,96.47
+res-6P1VN6A6,Cloud Run,australia-southeast1,87.35,70.7
+res-8IM8M8TY,Compute Engine,asia-east1,60.48,2.65
+res-CFVZ9YM8,Cloud VPC,europe-north1,69.63,29.21
+res-RZPR26RG,Cloud Storage,us-central1,26.45,34.41
+res-0D7YRCPL,Cloud Data Fusion,us-west1,68.88,94.74
+res-IK64CSKN,Kubernetes Engine,us-west1,18.42,2.48
+res-K7ZK8W1L,Cloud CDN,europe-west3,37.03,47.91
+res-78Q0LVMD,Cloud Spanner,southamerica-east1,13.67,83.33
+res-JWK1VY6C,Cloud VPC,southamerica-east1,27.43,84.27
+res-S7Q4AYVH,Kubernetes Engine,us-central1,93.19,83.81
+res-0DCGVMQZ,Dataflow,australia-southeast1,43.47,0.06
+res-67MMOXFA,Cloud VPN,asia-northeast1,29.57,45.03
+res-8YQ9D8TD,Kubernetes Engine,europe-west1,56.31,71.53
+res-QMUAHM07,BigQuery,us-west1,15.56,49.7
+res-O6M9SSN4,Cloud Functions,asia-northeast1,73.65,78.18
+res-LHZFUPDP,Cloud VPN,asia-southeast1,63.9,21.88
+res-AOZJGYUX,Pub/Sub,europe-west3,64.4,61.47
+res-NFHPGG0Z,Firestore,northamerica-northeast1,72.52,76.42
+res-KRBRGY62,Compute Engine,us-east1,43.54,40.44
+res-L0UE4NJN,Cloud Load Balancing,europe-west3,2.34,57.32
+res-YDT1D7I0,Cloud NAT,asia-southeast1,18.88,49.82
+res-LSZORKYT,Cloud Endpoints,us-east1,2.58,23.13
+res-TOM757KG,Compute Engine,asia-northeast1,79.34,95.42
+res-P3K1XB02,Kubernetes Engine,northamerica-northeast1,30.82,50.6
+res-Q9JMMDUX,Cloud SQL,northamerica-northeast1,55.67,44.48
+res-HGKJZW45,AI Platform,asia-northeast1,77.76,26.69
+res-5V6UFGIT,Kubernetes Engine,europe-west1,82.78,31.85
+res-CDVJC43F,Cloud Run,asia-southeast1,33.42,31.61
+res-QMCYY81X,Cloud Endpoints,australia-southeast1,79.69,67.46
+res-VUSTFBR7,Cloud Load Balancing,asia-northeast1,65.42,29.42
+res-4PZ1KJHH,Cloud Functions,asia-northeast1,92.04,82.45
+res-THEHRU3S,BigQuery,europe-west3,18.99,59.28
+res-F13OGCS1,Cloud Memorystore,europe-west3,65.15,81.42
+res-KGO1KFI6,Cloud Armor,asia-southeast1,10.79,45.08
+res-00VD7NNT,Cloud VPC,europe-west1,57.33,79.37
+res-GCNCHXF4,Cloud Endpoints,us-central1,62.81,7.46
+res-UMMHRIG7,Cloud SQL,asia-southeast1,62.21,85.89
+res-O249RCT8,Cloud Interconnect,us-east1,22.24,91.03
+res-O5HIQONO,Cloud SQL,southamerica-east1,93.73,55.25
+res-MSIXWNK6,Cloud Run,southamerica-east1,27.55,95.39
+res-9L80VK58,Cloud Dataproc,asia-northeast1,54.99,32.47
+res-KNQJEPTH,Compute Engine,us-central1,41.38,69.35
+res-BHG77DRY,AI Platform,asia-southeast1,25.8,10.74
+res-CGVIM3VM,Dataflow,us-central1,21.13,54.87
+res-4PLMEJQY,Pub/Sub,asia-southeast1,75.12,96.34
+res-X0NWEN6B,Cloud Interconnect,australia-southeast1,38.24,36.55
+res-YA2CNX3Q,Cloud Run,asia-southeast1,78.6,19.79
+res-7L8FKGV4,Cloud NAT,europe-west3,79.54,64.97
+res-L83XSLB2,Cloud Load Balancing,us-west1,85.75,45.93
+res-ORVHD3QJ,Cloud Dataproc,us-east1,37.68,74.51
+res-WNYYXOZ8,Cloud Interconnect,asia-east1,18.97,49.91
+res-OPAHBCNW,AI Platform,us-east1,35.2,99.25
+res-9BXRHYAB,Cloud Armor,asia-northeast1,86.36,97.38
+res-IFIVJIKO,Container Registry,europe-west1,70.34,22.79
+res-N63N1THH,AI Platform,australia-southeast1,80.52,3.16
+res-YBFM0HGL,Cloud CDN,us-central1,45.55,33.79
+res-0IP8J7AC,Compute Engine,northamerica-northeast1,46.61,20.63
+res-W2V0JO7D,Cloud Data Fusion,europe-west1,12.86,16.46
+res-GGDLBTZY,AI Platform,northamerica-northeast1,95.23,25.07
+res-P764A8A1,Cloud Dataproc,us-central1,66.17,85.23
+res-M3J3HSIX,Container Registry,asia-northeast1,6.36,34.04
+res-0HQNQVI5,Cloud CDN,asia-east1,94.48,95.76
+res-35L3HOZL,Compute Engine,europe-west3,10.75,31.36
+res-AUEOBCLI,Cloud Endpoints,us-west1,84.67,35.96
+res-P7E29M8B,Cloud Data Fusion,us-east1,98.75,78.64
+res-ZCUUTLGI,Cloud Memorystore,asia-northeast1,36.26,92.8
+res-QL123BDS,Cloud Load Balancing,asia-southeast1,79.13,2.77
+res-L6L55VM8,Cloud Functions,southamerica-east1,73.99,93.62
+res-2PQ8JLFF,Cloud CDN,us-central1,64.93,53.51
+res-XUQR0FEN,Pub/Sub,asia-northeast1,94.09,46.58
+res-0XF3LPGM,Cloud SQL,southamerica-east1,38.82,30.39
+res-K77K7HI1,BigQuery,us-central1,50.16,91.46
+res-B6UNMR1R,Compute Engine,us-west1,3.37,87.82
+res-XCONMZ4R,Cloud SQL,asia-southeast1,41.13,18.29
+res-F5EMGMM8,Cloud SQL,northamerica-northeast1,22.26,20.26
+res-O3VMKAIQ,Cloud Interconnect,asia-east1,44.43,72.55
+res-WNBNYM8O,Cloud CDN,northamerica-northeast1,84.72,56.53
+res-LOBNLX91,Cloud Run,us-east1,57.31,94.45
+res-04X4P614,Cloud Storage,europe-west1,88.64,51.63
+res-09NGMZMO,Cloud Storage,us-east1,6.2,55.19
+res-HPZG31IQ,Pub/Sub,asia-southeast1,13.18,37.74
+res-6KO0D3WF,Cloud Memorystore,us-central1,64.73,87.5
+res-BIUTYIMI,Cloud Spanner,us-east1,78.98,27.19
+res-D1HIUXNT,Cloud Dataproc,us-east1,77.27,56.3
+res-AFB773PU,Pub/Sub,europe-north1,93.94,69.69
+res-4N1DTK2I,BigQuery,us-east1,0.05,75.85
+res-SFJXVKKV,Firestore,us-west1,24.8,95.47
+res-OYTZUKIA,Cloud Data Fusion,us-east1,79.78,48.02
+res-WLX7A2R1,Cloud Storage,asia-east1,48.74,84.32
+res-HX66EBRY,Dataflow,asia-northeast1,83.1,14.15
+res-7UGY460K,Pub/Sub,southamerica-east1,32.08,0.2
+res-13MDNGII,BigQuery,europe-west3,98.57,99.09
+res-ASCHOJSB,Kubernetes Engine,europe-west3,88.82,39.26
+res-M3ZBKI2V,Cloud Memorystore,us-central1,79.24,95.25
+res-ZVJ578GN,AI Platform,asia-southeast1,95.69,89.69
+res-6EVRQG86,Cloud Interconnect,northamerica-northeast1,52.88,25.92
+res-XE6UW387,Cloud Load Balancing,us-east1,63.44,18.89
+res-6OMQ4VML,Cloud Armor,northamerica-northeast1,40.23,67.49
+res-W2W76LHZ,Cloud Interconnect,asia-southeast1,19.8,65.78
+res-XKCDKTD2,Cloud Armor,northamerica-northeast1,76.75,96.32
+res-JIXXZX0J,Cloud Build,australia-southeast1,46.66,62.41
+res-JS3UWAGV,Cloud Armor,australia-southeast1,45.75,59.94
+res-ZA5L8Z41,Cloud VPC,europe-west3,84.53,96.7
+res-V7ARIHDE,Cloud CDN,asia-southeast1,77.63,99.01
+res-J6ZAWPRX,Dataflow,asia-east1,11.6,26.83
+res-83N992IF,Compute Engine,europe-west3,2.99,45.28
+res-WK1ERI38,Compute Engine,asia-east1,64.78,85.55
+res-6KHDCRDB,Kubernetes Engine,europe-west1,52.87,12.57
+res-EM2XFZ8L,AI Platform,asia-east1,71.61,22.98
+res-G09747ZS,AI Platform,asia-east1,89.11,63.51
+res-6BOEVI0R,Cloud SQL,europe-west3,3.09,72.71
+res-NXRJ4YNL,Cloud VPC,us-central1,24.84,34.47
+res-GZEVM27G,BigQuery,europe-north1,17.41,99.05
+res-9N3H6DQ3,Cloud Functions,europe-west1,33.3,50.82
+res-VTF7HJFJ,Cloud Armor,northamerica-northeast1,90.66,58.44
+res-MT5KX17K,Cloud Armor,asia-east1,94.51,36.74
+res-MUK4Z2BS,Cloud Interconnect,us-west1,85.96,27.08
+res-ZKMC08Q6,Cloud VPN,us-central1,37.77,12.91
+res-JVK1HOLG,Cloud Run,europe-north1,56.67,18.24
+res-IFBHPEQV,Pub/Sub,europe-west1,71.14,15.17
+res-H40WACZG,Cloud Functions,us-west1,12.98,59.81
+res-1WUR8G93,Cloud Interconnect,europe-west1,91.43,25.67
+res-TZCL1KUV,Dataflow,europe-west3,1.0,52.13
+res-C7QGGDW5,BigQuery,europe-west3,10.4,68.25
+res-73GWCHWA,Cloud Dataproc,us-central1,75.84,48.46
+res-EO8OTO8A,Pub/Sub,asia-southeast1,47.53,47.88
+res-73ZAL0VC,Cloud Build,asia-northeast1,58.32,34.34
+res-YLWPCS4J,Firestore,europe-west1,34.12,17.38
+res-P1D6Y54C,Cloud VPN,us-east1,65.25,76.26
+res-P7GN3K3R,Cloud NAT,europe-west1,60.36,66.74
+res-MZB1S515,Cloud Storage,southamerica-east1,53.72,31.97
+res-1T4FT6CF,Cloud Run,europe-west1,59.04,8.79
+res-90LFZLNG,Cloud VPC,northamerica-northeast1,19.53,64.79
+res-8N8FWB7N,Cloud Memorystore,europe-west1,21.04,48.33
+res-EN9HYT2Z,Cloud Data Fusion,australia-southeast1,69.53,65.04
+res-5L671N5R,Cloud Dataproc,europe-north1,33.65,36.53
+res-1M0Q8CHS,Cloud Spanner,asia-southeast1,87.12,92.54
+res-J6HX9Q39,Cloud Functions,asia-east1,73.41,13.38
+res-WXMB7NAK,AI Platform,northamerica-northeast1,79.32,90.15
+res-170DHBTE,Kubernetes Engine,australia-southeast1,87.12,52.29
+res-Z5B8KSYG,Cloud Storage,southamerica-east1,45.37,23.16
+res-29Q20CVB,Cloud Endpoints,asia-northeast1,82.22,31.66
+res-GXCYBT0U,Cloud Load Balancing,northamerica-northeast1,52.3,67.42
+res-UGRRL92J,Compute Engine,us-west1,69.06,98.73
+res-OT3AHW3P,Cloud Armor,asia-southeast1,85.58,90.93
+res-302U0L3S,Cloud VPC,us-east1,51.25,51.34
+res-34QKC3L8,Pub/Sub,europe-west3,77.26,40.23
+res-7KU20OYT,Cloud Endpoints,asia-southeast1,48.44,61.01
+res-53MWIOTB,Firestore,us-central1,50.55,89.83
+res-EYHDF3I5,AI Platform,southamerica-east1,6.12,55.38
+res-DTA164QF,Cloud Interconnect,us-west1,23.88,21.64
+res-WBZ9MQQ6,Cloud Data Fusion,asia-southeast1,62.45,74.75
+res-736606E0,Cloud VPN,asia-east1,85.75,92.34
+res-3SESG8V7,Cloud Memorystore,asia-east1,80.96,95.33
+res-DFQJABAV,Firestore,europe-west3,55.44,27.23
+res-IP58UFOC,Cloud Load Balancing,asia-northeast1,34.33,16.97
+res-DXFGDOXR,Cloud SQL,europe-west3,3.98,48.93
+res-B5CBCS7N,Cloud Build,europe-west1,9.72,54.35
+res-89970DYQ,Cloud Interconnect,northamerica-northeast1,36.35,94.15
+res-2AKD3D5G,Cloud CDN,asia-northeast1,95.51,84.66
+res-283P4R0H,Firestore,northamerica-northeast1,43.53,85.79
+res-4DJD3851,Cloud CDN,europe-west1,44.23,71.52
+res-M9M70ZPZ,BigQuery,asia-east1,12.19,1.93
+res-4NROFVST,Cloud Run,us-east1,41.26,48.11
+res-7HJ4T115,Cloud Endpoints,asia-east1,96.27,80.32
+res-3LCAI3LD,Cloud VPC,europe-north1,22.38,66.68
+res-WCPBCXOU,Cloud Run,us-central1,99.3,63.9
+res-6J904SEE,Cloud VPC,us-central1,88.4,75.88
+res-C7XKMCFZ,Cloud Memorystore,asia-east1,93.46,86.06
+res-4B0XP5WC,Pub/Sub,northamerica-northeast1,13.63,89.42
+res-UDEMX028,Cloud CDN,europe-west1,81.79,49.0
+res-91ZZKPJI,Cloud Run,asia-northeast1,51.91,8.24
+res-JVDFHO7N,Cloud Data Fusion,southamerica-east1,28.62,31.18
+res-0218J7D8,Cloud Load Balancing,europe-north1,74.98,52.71
+res-JTYGDNH2,Cloud Run,us-central1,86.33,39.77
+res-Y7Q58WZT,Cloud Storage,asia-northeast1,62.27,34.83
+res-3UMQCQ7L,Cloud NAT,europe-north1,85.69,89.77
+res-18VH12GB,AI Platform,europe-north1,76.03,21.71
+res-JN0AHW8I,Cloud Memorystore,australia-southeast1,36.0,16.45
+res-Q146W4NW,Cloud Armor,northamerica-northeast1,13.91,69.12
+res-RY520DKS,Cloud Armor,northamerica-northeast1,18.18,17.51
+res-FIFHP5ZQ,Dataflow,southamerica-east1,86.87,51.35
+res-VIBAAJU5,Cloud Run,europe-west3,89.58,44.85
+res-1YDLUFQT,Cloud Run,northamerica-northeast1,59.3,50.53
+res-4SLUER38,Cloud SQL,us-east1,16.01,32.19
+res-QF6RILJO,Cloud Spanner,asia-southeast1,57.85,68.46
+res-DMFUA1DF,Cloud Interconnect,us-east1,10.48,75.61
+res-F1XQDNVO,Cloud Dataproc,asia-northeast1,84.58,66.01
+res-MOZFAE74,BigQuery,europe-west3,77.86,5.25
+res-GVFZ0SMQ,Cloud CDN,asia-southeast1,35.96,66.36
+res-26V8MDKP,Cloud Storage,asia-southeast1,97.77,81.97
+res-ZGMEQDGM,Cloud Dataproc,asia-northeast1,81.44,44.07
+res-G897SS0M,Compute Engine,northamerica-northeast1,74.59,21.19
+res-SLNI45BI,Cloud Endpoints,australia-southeast1,21.34,95.77
+res-K1E7YCCI,Pub/Sub,australia-southeast1,72.9,43.71
+res-PYSNFSN2,Cloud Dataproc,australia-southeast1,44.12,97.47
+res-VIN5D25W,Cloud Memorystore,northamerica-northeast1,96.17,81.61
+res-7XJ95SED,Cloud Storage,australia-southeast1,28.47,21.39
+res-86BKSPWE,Pub/Sub,europe-west3,24.03,11.41
+res-9QO2FLXN,Cloud Data Fusion,europe-west1,75.94,56.56
+res-RTW0L80S,Cloud Storage,us-west1,98.94,80.47
+res-W3LTP3WP,Cloud Dataproc,asia-northeast1,1.21,31.08
+res-YQQ8HHB8,Cloud Load Balancing,us-central1,82.52,31.1
+res-IZW2W4XT,Cloud VPN,us-central1,34.35,88.63
+res-3F8DKCVT,Cloud Build,southamerica-east1,34.32,66.1
+res-1LJV1O1D,Compute Engine,southamerica-east1,95.33,2.13
+res-2UBLDDOC,Cloud Endpoints,australia-southeast1,92.23,25.12
+res-IKZR0V6S,Cloud Build,asia-east1,98.21,48.43
+res-0GZ8OVBM,Kubernetes Engine,asia-east1,15.36,83.56
+res-JIIFFF2O,Cloud Build,asia-east1,91.96,91.61
+res-1C1MLL0U,Firestore,asia-northeast1,38.11,0.95
+res-MF4NDR22,Cloud SQL,us-central1,13.63,91.41
+res-4ZQSMUOB,Cloud VPC,northamerica-northeast1,28.47,9.27
+res-100J1BTT,Cloud Build,europe-west1,8.79,52.74
+res-RJ0E47ZX,Cloud VPC,asia-southeast1,38.45,58.64
+res-YXBRWF8R,Compute Engine,southamerica-east1,28.29,4.12
+res-ATPOHCEH,Kubernetes Engine,northamerica-northeast1,86.34,15.71
+res-XVWM45WT,Firestore,southamerica-east1,8.67,25.58
+res-4ZQ18WTF,BigQuery,europe-west3,99.22,99.12
+res-S5U6W344,Dataflow,northamerica-northeast1,89.95,17.36
+res-VA3KJDZY,Cloud Endpoints,us-east1,40.42,3.39
+res-Z35RBDV4,Cloud Endpoints,asia-east1,16.04,92.44
+res-3VGZRWN0,Cloud Dataproc,asia-southeast1,0.69,79.14
+res-MRQ0A8DI,Cloud Dataproc,northamerica-northeast1,5.63,80.46
+res-DXKGGUD7,Cloud SQL,asia-east1,0.69,57.08
+res-F6974M69,Cloud Interconnect,us-west1,36.36,12.6
+res-6NNXDHTY,Compute Engine,us-central1,5.08,95.79
+res-RUL6UJ2I,Cloud NAT,asia-southeast1,8.79,61.74
+res-7FJ5OXXK,Cloud Functions,asia-southeast1,56.01,51.42
+res-5LLLKIJS,BigQuery,northamerica-northeast1,64.24,46.71
+res-ZUP1NWYK,AI Platform,us-west1,59.38,77.29
+res-Z3DIR5XZ,Cloud Storage,australia-southeast1,44.3,51.81
+res-G35CH69Y,Container Registry,northamerica-northeast1,97.45,33.87
+res-UIJBQHY2,Cloud VPN,europe-west3,42.83,23.04
+res-BGUFYUQ7,Cloud Dataproc,us-west1,47.39,38.48
+res-YVDZ7Y3W,Cloud CDN,australia-southeast1,6.97,29.33
+res-7WRJI2RL,Cloud VPN,europe-west1,14.61,58.3
+res-MHVWXAQE,Cloud VPN,asia-east1,60.59,24.0
+res-6SG95JJU,Cloud NAT,australia-southeast1,38.37,95.07
+res-4PF8L5PT,Cloud Armor,us-west1,62.74,66.9
+res-0GMDP20S,Compute Engine,us-central1,51.72,22.33
+res-URVB26BJ,Firestore,australia-southeast1,11.3,28.26
+res-9K7LR2E5,Cloud Endpoints,asia-northeast1,26.6,26.62
+res-EEVOKLZA,Cloud VPC,europe-west1,87.07,33.92
+res-P3JCTDOS,AI Platform,europe-west1,23.39,56.76
+res-EBCDGE0Z,Cloud Dataproc,asia-northeast1,99.52,22.92
+res-S8V5CKIR,Cloud Dataproc,asia-east1,30.09,42.9
+res-L9JQCL5H,Dataflow,southamerica-east1,50.28,11.88
+res-U8V4KCX7,Cloud Armor,australia-southeast1,26.61,62.42
+res-W85DRFX6,Cloud CDN,us-central1,60.38,37.62
+res-G0M36ARR,Cloud CDN,us-east1,57.94,80.47
+res-ZL3PAL15,Cloud Endpoints,us-central1,94.96,77.92
+res-LQKRRLX7,Cloud Memorystore,europe-west3,89.16,0.73
+res-UATET0ZG,BigQuery,europe-west1,61.71,91.21
+res-H0FLX264,Cloud NAT,asia-southeast1,66.59,58.88
+res-6IVQ41GN,Cloud Memorystore,europe-north1,92.21,96.64
+res-3KCNHXTD,Cloud Armor,europe-west1,33.13,93.68
+res-K495NBU3,Cloud CDN,northamerica-northeast1,10.52,88.01
+res-OTHYLWH2,Cloud VPC,southamerica-east1,45.14,86.59
+res-6801EISE,Pub/Sub,southamerica-east1,73.95,45.25
+res-M9S9G8PA,Cloud VPC,us-central1,6.46,76.09
+res-9R1D3HRY,Cloud Build,us-east1,36.9,70.47
+res-CRE9O9RH,Pub/Sub,us-central1,73.09,38.66
+res-T0OGQ1VW,BigQuery,northamerica-northeast1,88.19,34.34
+res-U0XU6E1T,Cloud Dataproc,asia-east1,80.81,91.42
+res-IY6FLR1C,Dataflow,us-west1,25.2,53.54
+res-FKAJATB6,Dataflow,northamerica-northeast1,16.92,16.22
+res-NWYU1CZI,BigQuery,europe-west1,98.35,57.52
+res-92H4UOES,Cloud CDN,europe-north1,97.07,47.44
+res-7MPLP0WF,Cloud Run,us-central1,55.83,51.05
+res-MJRPXFOX,Cloud SQL,asia-northeast1,3.96,14.6
+res-MD82YFPZ,Kubernetes Engine,asia-east1,94.2,76.15
+res-BTTU0WCG,Firestore,asia-east1,48.81,92.23
+res-7LLUZT3G,Cloud Endpoints,europe-north1,21.58,24.91
+res-P8SSCHN9,Container Registry,asia-east1,82.09,49.34
+res-OPE31JB2,Kubernetes Engine,europe-north1,92.84,49.35
+res-D2NUI8OM,Cloud Spanner,asia-northeast1,80.23,41.57
+res-FUUMP7RH,Firestore,europe-west1,68.82,26.87
+res-2H6QN7WR,Cloud VPN,europe-north1,24.41,29.04
+res-C3AMONZ6,Cloud VPN,europe-west1,59.68,32.7
+res-A7Y0GW1C,Cloud Functions,europe-west1,10.03,96.22
+res-IU418MQO,Cloud SQL,australia-southeast1,68.2,51.61
+res-X1YXF17C,Cloud Functions,southamerica-east1,5.07,44.06
+res-ZZQL1YQ2,Cloud Run,australia-southeast1,93.43,60.69
+res-WIQEH8YU,Cloud SQL,us-east1,58.6,70.99
+res-OYKGBR4C,Compute Engine,europe-west3,0.19,63.07
+res-8ZPK23NO,Kubernetes Engine,us-west1,97.05,97.65
+res-UM51L7IM,Cloud Build,us-east1,4.53,74.01
+res-3E70ZYHQ,Cloud Armor,us-west1,1.72,74.52
+res-6SP2IRJE,Container Registry,us-west1,71.11,20.31
+res-GLWSU5H0,Cloud Memorystore,southamerica-east1,5.33,50.11
+res-RF559IVM,Cloud Spanner,us-west1,92.88,35.54
+res-ZRWDCB3G,Pub/Sub,us-east1,15.28,86.99
+res-HD39T851,Firestore,europe-west1,18.79,10.51
+res-5KDNGDZZ,Cloud Interconnect,europe-north1,50.11,2.28
+res-5RZ6TIFT,Kubernetes Engine,asia-northeast1,44.88,94.96
+res-4TBQH6B1,BigQuery,asia-northeast1,19.36,40.14
+res-RNNS13FP,Compute Engine,australia-southeast1,73.77,16.96
+res-7GZ4LH6T,Cloud Run,us-central1,32.95,50.84
+res-UPQDPFWM,Container Registry,europe-north1,69.47,60.8
+res-65KB06P4,Dataflow,asia-east1,93.48,32.8
+res-PNEPCKHW,Cloud NAT,us-east1,61.06,25.1
+res-UWUK1WBC,Cloud Interconnect,us-west1,31.76,4.0
+res-LOIOQXNF,Cloud Interconnect,asia-southeast1,3.07,5.56
+res-RDEPCFLV,Cloud Functions,us-west1,66.21,60.58
+res-6XJ1JNZ2,BigQuery,asia-northeast1,98.0,36.52
+res-LBZMB3VM,Cloud Endpoints,asia-east1,85.01,78.84
+res-O49NSWHT,Cloud Memorystore,southamerica-east1,0.72,75.7
+res-20FMK4XS,Cloud CDN,northamerica-northeast1,20.92,76.59
+res-17K5MA2I,Cloud Armor,asia-northeast1,71.19,63.19
+res-GDQLCMX8,Cloud Data Fusion,europe-west1,59.44,62.96
+res-NKCZLRJU,Cloud SQL,asia-east1,63.21,81.01
+res-Q1HJ9CE1,Cloud SQL,asia-northeast1,95.97,44.27
+res-6LM9YMD7,Cloud NAT,southamerica-east1,64.58,63.3
+res-12TS2RYR,Cloud Run,us-central1,17.24,65.59
+res-O8PDL53S,Compute Engine,europe-west1,19.84,38.28
+res-3KX732X1,Cloud VPN,us-east1,0.88,78.54
+res-JVCW6WXY,BigQuery,europe-west1,54.75,93.39
+res-SXWYPIJP,Cloud Storage,asia-northeast1,46.23,64.83
+res-2QQ6HOHO,BigQuery,northamerica-northeast1,27.67,10.1
+res-PAFNOK2A,Cloud Dataproc,asia-northeast1,8.65,10.66
+res-D79LIUCM,Cloud Endpoints,australia-southeast1,13.28,86.26
+res-O7TJPBX0,Cloud NAT,us-central1,98.64,64.86
+res-WGSVDFWN,Cloud VPN,europe-west3,97.98,92.04
+res-4DO2MP7J,Cloud Load Balancing,southamerica-east1,13.6,72.79
+res-E1TEQ68A,Cloud Build,europe-west3,74.52,16.13
+res-9EXDL0LJ,Dataflow,us-east1,34.31,45.39
+res-9I0KF8ZE,Cloud Interconnect,asia-east1,65.68,58.07
+res-1P8GV0VG,Container Registry,us-west1,43.62,75.96
+res-C6M2YMQC,Pub/Sub,northamerica-northeast1,84.34,39.99
+res-Y540QPHT,Pub/Sub,southamerica-east1,24.37,98.76
+res-74241U61,Kubernetes Engine,australia-southeast1,83.18,59.63
+res-6F43M9Y6,Cloud Armor,asia-east1,44.1,34.63
+res-VWM05I69,Cloud Load Balancing,southamerica-east1,32.34,42.97
+res-G5VJ1M4Z,Dataflow,us-east1,42.96,39.11
+res-HS2X631B,Kubernetes Engine,europe-north1,44.81,78.87
+res-LYGNJ32Z,Cloud Run,europe-north1,83.34,51.43
+res-Z56ZPSDU,Compute Engine,us-east1,28.85,92.55
+res-C6R5KLBL,Cloud NAT,europe-north1,48.3,90.99
+res-5GDKWNDY,Cloud Endpoints,northamerica-northeast1,24.66,3.98
+res-T3Y6SA4H,Cloud Build,asia-southeast1,60.44,77.79
+res-1HP4FD4P,Firestore,australia-southeast1,45.68,22.22
+res-GZ7OSG7F,Cloud Interconnect,europe-north1,34.9,34.24
+res-JVCSJXZW,Firestore,europe-west1,52.02,75.19
+res-3KHNOERC,Cloud Interconnect,southamerica-east1,18.05,9.28
+res-82O1CU5O,Kubernetes Engine,asia-east1,50.19,66.6
+res-FKBX47G9,Cloud Run,europe-north1,41.18,81.14
+res-VN7DLO1M,Cloud Interconnect,asia-southeast1,2.5,40.41
+res-DN37URKZ,Cloud NAT,asia-northeast1,16.08,67.34
+res-4E62CARB,Cloud Storage,europe-west3,22.24,40.82
+res-5GP5VC4H,Cloud SQL,us-central1,55.5,63.99
+res-NSTICBTG,Pub/Sub,northamerica-northeast1,37.54,1.19
+res-0WGR132X,Cloud Memorystore,us-east1,44.96,44.96
+res-1ET43TWO,Cloud NAT,europe-west1,59.39,3.49
+res-J3K0S8WA,Cloud VPC,asia-east1,83.99,46.32
+res-ZNB547LC,Cloud Memorystore,us-east1,26.65,8.78
+res-TJ8PJWH3,Cloud CDN,southamerica-east1,59.36,91.81
+res-X8Z2TTPB,Cloud Build,asia-southeast1,94.84,65.76
+res-ID3TQL0D,Cloud NAT,asia-southeast1,69.96,68.23
+res-VQUTFC77,Cloud Functions,europe-north1,35.79,67.52
+res-3KUVBA4U,Kubernetes Engine,europe-north1,61.69,53.28
+res-8TQHCUBR,Firestore,europe-west3,60.79,7.4
+res-G1UKX19E,Cloud CDN,southamerica-east1,93.75,81.69
+res-5Z4G3E2Q,BigQuery,asia-east1,10.47,51.64
+res-389SKH1S,AI Platform,asia-east1,1.43,54.69
+res-PMFSLBBH,Cloud Run,northamerica-northeast1,81.57,85.12
+res-PUPHN3NU,Cloud CDN,europe-north1,42.57,57.09
+res-EYL1TUPP,Cloud Armor,europe-west1,58.63,4.35
+res-J19CN3NN,Cloud Functions,southamerica-east1,51.68,40.39
+res-YJD6C3D4,Kubernetes Engine,northamerica-northeast1,48.01,77.78
+res-CUF8T9GJ,Compute Engine,us-central1,27.91,20.82
+res-ZYJ0EG74,Cloud Data Fusion,us-east1,71.99,90.71
+res-OGSC78DB,Cloud CDN,asia-east1,26.6,9.73
+res-VE7R48S7,Cloud VPN,asia-northeast1,53.95,27.86
+res-LOLZV3LI,AI Platform,northamerica-northeast1,65.04,3.91
+res-5X6K6WLT,Cloud VPC,asia-east1,96.28,35.39
+res-0CUDY9AM,Compute Engine,europe-west3,36.04,12.92
+res-AQ4RAS3L,Cloud Dataproc,us-west1,27.66,9.87
+res-646U2LFY,Cloud Endpoints,asia-northeast1,49.9,77.79
+res-AL8CY2G4,Cloud Endpoints,southamerica-east1,86.77,30.59
+res-I1EQ5CLU,Cloud Build,northamerica-northeast1,33.89,46.71
+res-RX9UX2JI,Cloud Functions,asia-east1,73.97,13.99
+res-XZR73CZX,Pub/Sub,us-central1,80.8,20.89
+res-0TOZI6GW,Cloud Data Fusion,southamerica-east1,88.89,58.96
+res-73GJ8ZUQ,Cloud Functions,australia-southeast1,22.19,50.81
+res-AEERPNRU,Cloud Storage,asia-southeast1,56.02,62.7
+res-04VZR9YX,Cloud Data Fusion,asia-southeast1,44.24,88.33
+res-XCM67VGG,Cloud NAT,asia-east1,88.72,54.12
+res-MHUZ0UCB,Cloud NAT,southamerica-east1,25.5,89.97
+res-6DI4L9KW,Cloud Run,asia-southeast1,63.32,15.88
+res-1OTG2ED8,Dataflow,us-central1,81.15,33.15
+res-YC6UWXKN,AI Platform,asia-southeast1,47.99,94.08
+res-EZZPDSGT,Compute Engine,asia-southeast1,37.57,32.15
+res-1RO85N0I,Compute Engine,southamerica-east1,40.24,94.45
+res-B0V0BXYX,Cloud Dataproc,us-east1,23.43,19.38
+res-Q1Z642YW,Cloud Interconnect,us-east1,8.12,42.07
+res-7I5BNPH4,Kubernetes Engine,australia-southeast1,35.24,50.33
+res-8OS99PYD,Cloud Spanner,southamerica-east1,24.7,82.03
+res-8BZBGC0U,Cloud Dataproc,europe-west3,59.54,17.43
+res-0PKXQAXF,Cloud Endpoints,us-east1,85.67,57.03
+res-16BUMNBK,Cloud Memorystore,europe-west1,90.6,16.05
+res-MF8DX3V6,Cloud Armor,us-central1,59.37,20.17
+res-H0DVICQY,Cloud Memorystore,southamerica-east1,22.52,11.7
+res-MMDE8EPH,Cloud Memorystore,asia-southeast1,39.3,69.62
+res-4S2BRMYT,Cloud Build,australia-southeast1,96.89,87.84
+res-XQL2AHQF,Cloud Spanner,australia-southeast1,55.72,40.37
+res-RQBGWF4Z,Firestore,australia-southeast1,5.05,34.96
+res-6RW65FE5,Kubernetes Engine,asia-southeast1,29.94,23.61
+res-BCMWHPZX,Cloud Endpoints,asia-east1,43.56,38.53
+res-O31OVWGU,Cloud Spanner,us-central1,49.46,31.14
+res-E7UTIGZQ,BigQuery,southamerica-east1,73.8,27.76
+res-09E1SUAC,Cloud VPN,europe-west3,30.35,94.56
+res-7DE9JX1O,Cloud VPN,northamerica-northeast1,0.67,93.53
+res-KMJ0ZWLU,Cloud NAT,europe-west3,11.58,44.74
+res-7YHGGLUF,Cloud Memorystore,europe-north1,50.22,39.91
+res-AVL32DIT,AI Platform,asia-southeast1,28.98,27.72
+res-NDDYJYFK,Cloud Spanner,australia-southeast1,52.27,85.56
+res-VUQ7XBR2,AI Platform,europe-north1,5.71,21.9
+res-58DCP6N2,Cloud Build,europe-west1,53.64,27.09
+res-OZI3Q9ZQ,Cloud NAT,us-east1,4.19,45.77
+res-BTHVTPVM,Cloud Memorystore,us-east1,83.25,23.02
+res-C5CZKKHQ,Cloud Armor,asia-east1,55.0,38.71
+res-VF6FXCMT,Firestore,us-central1,84.79,69.28
+res-72P7USQ6,Cloud SQL,europe-north1,7.5,81.05
+res-PTRRMRUK,Cloud Interconnect,europe-north1,55.6,58.23
+res-IJNXZ1NF,Container Registry,europe-north1,69.25,79.97
+res-8F9Q0YB6,Cloud VPC,us-east1,62.75,96.88
+res-ZT4WVZWK,Cloud Run,southamerica-east1,98.37,72.23
+res-KSQS8ZME,Cloud Spanner,southamerica-east1,95.56,72.32
+res-LYT5L04L,Cloud Dataproc,northamerica-northeast1,45.3,34.28
+res-Z20WG5ZX,Container Registry,europe-north1,65.91,16.06
+res-S0A3I6KB,Cloud CDN,us-central1,54.61,56.86
+res-EJM2VMLK,Cloud Spanner,europe-west1,97.45,80.05
+res-1N1PQBTG,Dataflow,europe-west1,80.47,96.47
+res-9DDBUWHQ,Kubernetes Engine,asia-southeast1,62.01,87.4
+res-KC83Q99Y,Cloud Run,europe-west1,31.15,9.74
+res-YD1IOCX0,Cloud Build,southamerica-east1,14.52,59.68
+res-US4RKQ3B,Cloud SQL,us-east1,80.25,53.74
+res-45UOBT4K,Container Registry,europe-west3,59.15,20.62
+res-R6V1BSDX,AI Platform,australia-southeast1,34.64,35.93
+res-539OP86H,Cloud VPN,southamerica-east1,90.33,23.82
+res-R6V5BB2L,Cloud Load Balancing,northamerica-northeast1,1.32,59.95
+res-2RV15ZP7,Cloud Build,europe-west1,21.6,39.95
+res-XK8ZUWJA,Firestore,europe-west1,54.66,80.7
+res-ZYERG9LE,Cloud Memorystore,asia-east1,32.98,73.1
+res-0JHYJ1B4,Container Registry,us-east1,85.02,46.63
+res-2JRVPSWP,Cloud Functions,us-central1,1.31,91.65
+res-AP3286AB,Cloud VPC,europe-west3,76.47,34.82
+res-9DNO9QPT,Cloud SQL,us-central1,5.09,86.08
+res-J4TRG8XL,Cloud Functions,asia-east1,88.9,43.58
+res-S6ZTAF66,Cloud Functions,europe-west3,19.67,91.21
+res-FOA4IPAX,Cloud Spanner,asia-southeast1,24.27,80.79
+res-3C0U1R2L,Cloud VPN,europe-north1,79.25,88.04
+res-TN5WOFB9,Pub/Sub,europe-west1,59.62,83.14
+res-WVOZ77BZ,Cloud VPN,asia-east1,47.74,44.67
+res-C2XCQI33,Container Registry,us-east1,44.2,31.66
+res-2477FO6T,Cloud Data Fusion,us-west1,51.86,87.87
+res-ORDNJ24E,Kubernetes Engine,australia-southeast1,70.13,59.73
+res-FRZUHUVP,Dataflow,europe-west1,71.61,91.37
+res-UROCE2L7,Cloud VPC,europe-west1,74.65,31.91
+res-LR7KJKOA,Cloud SQL,europe-west1,92.08,70.7
+res-UGEUXAAR,Kubernetes Engine,us-central1,52.52,97.7
+res-W8GT53T9,Cloud NAT,us-west1,6.07,48.18
+res-ALXOYSRK,Cloud Data Fusion,southamerica-east1,94.02,16.06
+res-BZNFRDX2,Cloud VPC,europe-north1,23.07,31.52
+res-6C3V0R66,Cloud Storage,asia-northeast1,18.53,30.3
+res-UOI35WIO,Cloud CDN,europe-west3,74.93,39.42
+res-7SK0IW04,Cloud Storage,europe-west3,94.49,62.81
+res-FHUOQ7BP,Cloud Armor,europe-west3,39.04,90.32
+res-2H5XPJCL,Pub/Sub,southamerica-east1,77.41,56.61
+res-2XJ967QZ,Cloud Armor,us-central1,87.85,37.18
+res-4QU0YIQZ,Cloud VPC,europe-west3,9.78,85.01
+res-X5BTK7T1,Cloud Data Fusion,asia-southeast1,21.95,3.74
+res-ILRQ5BOR,Cloud Storage,northamerica-northeast1,37.34,87.67
+res-LZN5MXKZ,Pub/Sub,asia-east1,27.33,95.49
+res-GIS6VY8D,Cloud Build,southamerica-east1,90.24,74.11
+res-9PQAWL9B,Cloud Build,europe-west3,79.56,21.86
+res-A4ULLZJW,Cloud Storage,us-west1,13.58,33.18
+res-NMOO691Q,Cloud NAT,northamerica-northeast1,99.97,28.88
+res-JIHT0WWH,Cloud VPN,southamerica-east1,97.85,91.44
+res-AFUYJB0H,Cloud Build,europe-west3,40.56,5.12
+res-JMGZF3QU,Cloud Endpoints,europe-north1,84.51,45.14
+res-244K42M1,Pub/Sub,asia-southeast1,20.99,98.45
+res-FSPGUZ6S,Cloud Run,asia-east1,97.4,56.97
+res-NJ8FT0KB,Firestore,asia-southeast1,58.89,97.27
+res-P8YZ4FWM,Cloud Endpoints,northamerica-northeast1,59.89,18.97
+res-1GXD61J7,Cloud Data Fusion,southamerica-east1,34.89,39.97
+res-2QG7Y510,Cloud Run,us-central1,65.91,24.26
+res-LN6R2D91,Kubernetes Engine,asia-east1,76.81,64.04
+res-5YTFENT5,Cloud Build,southamerica-east1,26.95,25.64
+res-G5MKIZMW,Cloud Run,asia-east1,78.93,63.69
+res-602AFQM4,Kubernetes Engine,australia-southeast1,83.95,39.68
+res-AHNBC1V6,Cloud Endpoints,europe-north1,72.75,57.96
+res-L5LC38CL,AI Platform,us-central1,76.49,69.71
+res-ZOOSV7U0,Cloud Armor,europe-west1,28.27,51.95
+res-1J735M7J,Cloud Run,europe-west3,49.33,45.03
+res-RRTQYB1W,Cloud Memorystore,us-central1,96.43,51.92
+res-FGBS0WGH,Cloud Build,northamerica-northeast1,12.45,61.62
+res-PWICWFVI,Cloud Storage,europe-west3,56.26,62.14
+res-7YK3TQE4,Kubernetes Engine,asia-east1,91.64,12.52
+res-J0V30FRI,Cloud Interconnect,us-east1,73.3,96.95
+res-V73RDKOP,Cloud Endpoints,europe-west3,44.05,1.48
+res-PU0JBV9Y,Firestore,us-west1,81.61,50.26
+res-1KB82DYG,Pub/Sub,australia-southeast1,51.35,48.91
+res-X2N9B19G,Container Registry,asia-east1,90.78,86.3
+res-20XGKVRF,Cloud Endpoints,australia-southeast1,75.76,98.84
+res-RMU6UPAA,Dataflow,europe-west3,9.57,50.39
+res-D9YP5JBF,Cloud Storage,us-east1,57.06,22.3
+res-Q001KRCJ,AI Platform,us-east1,9.87,99.57
+res-88PVHM3A,Cloud VPN,us-east1,44.87,61.09
+res-G6T28FP4,Dataflow,northamerica-northeast1,72.52,1.51
+res-SV1O8NCR,Cloud CDN,europe-west1,7.57,82.52
+res-2JNCMS7N,Cloud Interconnect,us-central1,81.55,79.67
+res-V74BYSS7,Cloud Storage,europe-west3,5.83,72.51
+res-7HN7RZ4O,Firestore,europe-north1,81.56,41.86
+res-GS1KK7AZ,Pub/Sub,europe-north1,97.68,14.98
+res-D6S0XWDH,Cloud Run,europe-north1,58.0,73.66
+res-T0HRH0Q7,Cloud Build,us-east1,95.54,1.83
+res-S76CVVV0,Cloud Storage,australia-southeast1,36.32,44.99
+res-XID13Z75,Cloud Data Fusion,europe-west1,67.88,52.34
+res-IAQOWG44,Cloud Storage,europe-west3,15.15,0.46
+res-LWCETABL,Cloud Data Fusion,southamerica-east1,57.93,37.46
+res-AVUOMRX1,Cloud SQL,us-east1,45.97,23.87
+res-J8G7NJAD,Cloud Storage,northamerica-northeast1,9.59,28.75
+res-VDWB23OS,Kubernetes Engine,northamerica-northeast1,25.47,23.54
+res-FJK6RBWJ,Cloud SQL,us-east1,83.68,54.06
+res-89Y5XH07,AI Platform,europe-north1,44.99,73.76
+res-51S0QIGR,Firestore,australia-southeast1,95.1,76.72
+res-RQ2DAE5D,Cloud Run,asia-southeast1,5.5,55.66
+res-MUPY9G3R,Cloud VPC,asia-northeast1,15.52,37.1
+res-12ONWGY0,Cloud Armor,northamerica-northeast1,61.56,0.16
+res-TIDGZD5D,Cloud Memorystore,southamerica-east1,66.47,81.04
+res-OQIQBRJ4,Cloud SQL,europe-west3,56.03,6.02
+res-TOWIZPQ6,Cloud Interconnect,asia-east1,65.57,87.62
+res-HL2D36SZ,Cloud Build,europe-north1,22.99,75.22
+res-HXSZTC02,Cloud Run,northamerica-northeast1,25.89,96.14
+res-XVQ1M91N,Cloud VPC,northamerica-northeast1,35.39,32.36
+res-79FPROWE,Cloud Data Fusion,europe-north1,53.52,54.18
+res-723DJQ6D,Cloud Data Fusion,asia-northeast1,7.96,10.82
+res-UUZ2KMR0,Cloud VPN,us-east1,49.41,60.54
+res-2YI0KXQ4,Cloud Storage,southamerica-east1,37.22,58.66
+res-BIZLO9XV,Cloud Load Balancing,europe-west3,85.61,27.21
+res-3O5Q6SPM,Cloud Spanner,australia-southeast1,12.38,39.08
+res-LF2TM5UY,Cloud Endpoints,us-west1,62.06,35.75
+res-N1V5L3PF,Cloud VPN,northamerica-northeast1,75.7,97.66
+res-K27AH0K9,Cloud CDN,europe-north1,81.86,14.13
+res-FFU623P2,Cloud Interconnect,europe-west1,31.21,54.64
+res-XWQV2S7H,Cloud Functions,asia-northeast1,95.83,41.85
+res-9H929X64,Cloud Functions,asia-east1,93.44,68.76
+res-0OKK21UC,Cloud CDN,us-central1,70.05,67.12
+res-CL1J2OYA,Dataflow,europe-north1,57.77,5.48
+res-X4MU63JA,Firestore,asia-northeast1,38.26,33.25
+res-SEIJTZ7P,Compute Engine,asia-east1,10.17,93.94
+res-0JDXNFWD,Dataflow,europe-west1,56.0,45.03
+res-DFXDPR49,Cloud Interconnect,europe-west3,5.96,31.13
+res-39CXL3S6,Pub/Sub,asia-east1,46.98,68.94
+res-I8QITTRF,Firestore,us-central1,72.5,75.43
+res-7G3IAMPQ,Cloud Interconnect,asia-east1,99.67,25.22
+res-MSQ1NK26,Compute Engine,southamerica-east1,21.01,90.87
+res-3R9TGT07,Cloud Endpoints,northamerica-northeast1,81.91,97.66
+res-SQ9YX98C,Cloud CDN,europe-west3,43.99,26.46
+res-2W7UN71I,Cloud Endpoints,asia-northeast1,62.24,16.55
+res-P3ZI6VO8,Dataflow,asia-southeast1,84.53,65.92
+res-LDEFKZID,Cloud Armor,us-central1,49.86,71.17
+res-88OPB1KK,Pub/Sub,asia-east1,31.71,70.24
+res-GN2VQM09,Cloud Functions,us-west1,39.94,64.89
+res-AJJX91AK,Cloud Spanner,europe-north1,7.34,6.22
+res-7DBWLHZC,Cloud Spanner,europe-north1,48.44,33.53
+res-3B55JMP3,Pub/Sub,northamerica-northeast1,79.14,83.42
+res-ESKAT58I,Container Registry,us-central1,53.62,91.94
+res-BNWFJDUX,Dataflow,europe-west3,7.16,26.61
+res-Y2LPJK5N,Cloud VPN,northamerica-northeast1,71.06,31.47
+res-UCRJNM18,AI Platform,europe-west1,47.14,18.34
+res-ZGO426P7,BigQuery,europe-west1,58.92,50.88
+res-RJHBOG4O,Cloud Build,asia-east1,52.04,45.49
+res-BJRQUXE2,Firestore,europe-west3,39.2,95.49
+res-B56DIFV0,Cloud Load Balancing,asia-southeast1,28.77,38.37
+res-0ICXG4ZW,Cloud Dataproc,southamerica-east1,36.6,44.59
+res-BI34UWGA,Cloud CDN,northamerica-northeast1,58.6,13.0
+res-TUPZVVKE,Cloud Memorystore,us-east1,59.17,45.32
+res-GEV1Y8HI,Cloud Storage,us-central1,45.59,0.74
+res-PAL051U9,Compute Engine,asia-east1,29.46,43.02
+res-8J3C2M2T,Cloud VPN,us-east1,53.45,20.49
+res-WSPS7X5M,Cloud Endpoints,southamerica-east1,35.25,47.74
+res-0IY5CRHC,Cloud Endpoints,us-central1,53.22,40.17
+res-VYZLUG57,Firestore,asia-southeast1,95.03,33.02
+res-OORW7Y1Q,Compute Engine,europe-north1,64.12,10.05
+res-A5ZSG12K,Kubernetes Engine,northamerica-northeast1,43.12,83.74
+res-MAVKE4GL,Cloud Interconnect,us-west1,51.03,44.13
+res-0YFKNFF9,BigQuery,europe-north1,68.52,82.26
+res-9MSA5DVB,Cloud Memorystore,europe-west1,59.21,69.65
+res-0NU1STIM,Cloud SQL,northamerica-northeast1,2.61,7.63
+res-QGS9F0Q3,Cloud NAT,us-west1,87.72,47.91
+res-55NYF6H9,Firestore,europe-west3,5.54,13.21
+res-THH37V0A,Firestore,asia-east1,33.72,86.85
+res-TFPMPEIG,Container Registry,us-central1,51.19,96.26
+res-6N22OLZ8,Cloud Spanner,asia-northeast1,59.61,29.73
+res-U03PSDGO,Kubernetes Engine,us-central1,67.07,34.07
+res-C2BO9C9A,Cloud Build,asia-northeast1,15.22,33.29
+res-GTVL3MN7,Cloud Interconnect,us-west1,63.27,81.93
+res-OZF4OSTM,Cloud Functions,europe-west1,29.83,54.6
+res-8VF7SQNS,Cloud VPN,europe-west1,14.81,29.94
+res-TXE03SK4,BigQuery,southamerica-east1,7.52,70.95
+res-IKCJY3HZ,Firestore,northamerica-northeast1,4.19,66.7
+res-TIBV15AR,Cloud Build,asia-east1,8.17,50.76
+res-5YAYM33B,Cloud Interconnect,us-east1,52.18,35.2
+res-TH1L34PP,Compute Engine,europe-north1,96.41,93.46
+res-TX87IQKK,Cloud Functions,europe-west3,51.62,84.34
+res-SGGDE383,Cloud CDN,asia-southeast1,65.39,96.46
+res-GHLDEZ5Z,Cloud Memorystore,us-central1,78.52,13.57
+res-UKLS5GOC,Cloud Memorystore,northamerica-northeast1,9.38,29.91
+res-02OHKV13,BigQuery,asia-southeast1,66.96,5.11
+res-9NKCFDV5,Cloud Dataproc,europe-north1,55.0,94.6
+res-3L534J8F,Cloud NAT,europe-west1,31.41,66.93
+res-8URTNW3D,Cloud Load Balancing,southamerica-east1,89.81,9.69
+res-JANIO4Q7,Cloud VPC,europe-north1,24.74,87.26
+res-D898I2VF,Cloud Spanner,europe-west3,25.97,35.92
+res-MHZNFQHE,Cloud VPC,asia-northeast1,74.45,59.61
+res-DH7HJH9O,Kubernetes Engine,northamerica-northeast1,25.53,26.24
+res-A1PJKUSI,Cloud Run,asia-northeast1,40.96,17.44
+res-B7JMXF5F,Dataflow,us-west1,12.74,46.18
+res-ETVN9GGT,Dataflow,asia-northeast1,66.18,54.39
+res-AVLT0649,Cloud Run,asia-east1,63.58,55.02
+res-6LDJHEG0,Cloud Storage,australia-southeast1,18.21,45.07
+res-KMJQB3LC,Cloud Dataproc,us-central1,54.68,87.03
+res-39V2TT63,Cloud Build,southamerica-east1,6.38,81.03
+res-JNJGGP0G,AI Platform,europe-north1,5.17,44.41
+res-Q845DRSP,Cloud CDN,asia-southeast1,87.46,31.97
+res-VWLOQR77,Cloud Dataproc,asia-east1,19.48,46.39
+res-DVVN7T9Q,Cloud Run,northamerica-northeast1,13.75,88.12
+res-2YXBZC6D,Firestore,northamerica-northeast1,59.27,52.16
+res-0N5NMWZL,AI Platform,europe-west1,48.26,76.22
+res-YGMO3Z8T,Cloud Run,europe-north1,33.43,98.81
+res-8RTLG18B,Compute Engine,asia-east1,28.36,60.41
+res-G02OJ5GU,Cloud Spanner,australia-southeast1,7.24,88.14
+res-0OBWMFY3,Cloud CDN,australia-southeast1,29.26,5.84
+res-O6D0SC42,Cloud Build,europe-west1,50.46,15.86
+res-7G8BZR6E,Cloud Memorystore,asia-southeast1,46.44,26.05
+res-AGO278CW,Compute Engine,asia-southeast1,14.64,17.36
+res-Q4HVSTFI,Cloud Spanner,northamerica-northeast1,43.68,4.57
+res-LDUWFQNE,Cloud Spanner,asia-southeast1,2.54,73.14
+res-C9KNE491,Cloud Spanner,asia-southeast1,76.01,55.07
+res-XQMIIKI9,Cloud Memorystore,europe-north1,44.75,9.62
+res-60OEWXWF,Cloud Functions,us-west1,57.84,47.91
+res-DUKFU5I4,Cloud Spanner,us-west1,86.68,62.09
+res-G1ZCLA7N,Cloud Storage,australia-southeast1,12.13,62.87
+res-XNWD3FA7,Cloud Spanner,asia-southeast1,57.86,17.83
+res-CKK4HJG9,Dataflow,northamerica-northeast1,68.85,81.28
+res-D58ANTC0,Cloud Memorystore,asia-east1,15.91,64.82
+res-W1QVUAUY,Compute Engine,europe-north1,79.09,39.55
+res-YECWTX82,Pub/Sub,europe-west3,17.02,93.57
+res-5ON05WRC,Cloud Armor,australia-southeast1,13.75,65.66
+res-JEOTOEFV,BigQuery,australia-southeast1,34.57,79.93
+res-B9MWAZE5,Cloud CDN,southamerica-east1,44.48,83.85
+res-5O2320IK,Cloud SQL,us-west1,27.7,44.05
+res-2J6KURCC,Pub/Sub,southamerica-east1,54.45,66.21
+res-2E4RS9BK,Dataflow,asia-southeast1,26.77,9.98
+res-2B6KCTWB,Cloud CDN,europe-west3,44.62,71.37
+res-AKIHTJ34,Cloud Load Balancing,australia-southeast1,85.23,77.67
+res-DV9JRPGE,Cloud NAT,australia-southeast1,68.13,48.34
+res-366EBDKF,Cloud VPN,europe-west1,37.1,44.59
+res-RILN0892,Cloud Memorystore,us-east1,36.59,82.86
+res-UGI64PSX,Cloud Run,us-east1,3.69,38.04
+res-L7CEPN9U,Kubernetes Engine,asia-northeast1,99.25,14.54
+res-X1LNU5KK,Cloud Dataproc,us-east1,48.72,36.85
+res-IUHELOPE,Kubernetes Engine,us-central1,29.65,91.42
+res-1J9NB1YD,AI Platform,australia-southeast1,86.74,82.37
+res-J4Q4WQCN,Cloud Storage,asia-east1,88.78,53.5
+res-L8NU3JXW,Pub/Sub,asia-east1,33.15,23.82
+res-9ZHF4QCE,Cloud Endpoints,europe-north1,11.97,48.34
+res-C7Q1K5Q8,Pub/Sub,us-west1,77.29,66.41
+res-EVJ09YOW,Container Registry,europe-west1,5.84,51.52
+res-DCKJEF1X,Cloud CDN,asia-northeast1,18.89,68.0
+res-4NZZD9YJ,Cloud Storage,asia-southeast1,72.41,59.99
+res-E84XFGZ8,AI Platform,europe-west3,94.81,92.01
+res-I66UDVD3,Cloud Armor,europe-north1,48.47,70.78
+res-DYPURO0P,Cloud SQL,us-east1,10.28,50.53
+res-N1Q1Z73E,Cloud Build,asia-southeast1,76.58,6.03
+res-LWK6DJPU,Dataflow,australia-southeast1,32.91,22.82

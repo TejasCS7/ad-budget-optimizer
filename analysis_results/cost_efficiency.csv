@@ -1,0 +1,1001 @@
+Resource ID,Service,Region,Cost per Unit ($),Usage Unit
+res-ST6BAJ2N,Cloud Dataproc,europe-north1,5.239876718392124,Requests
+res-TYGNR0RV,Pub/Sub,europe-west1,9.819971361544242,GB
+res-S3I9C869,BigQuery,southamerica-east1,7.368050281043484,GB
+res-1RY9BZ6G,Cloud Endpoints,us-central1,4.409561633425542,GB
+res-S3HQYIZ2,Cloud Spanner,asia-southeast1,6.08948144761796,GB
+res-MWGCR6VT,Cloud Run,europe-north1,8.799212598425198,Hours
+res-FSWKHTQW,Cloud CDN,europe-west1,5.83910799532152,Requests
+res-S7I6Z6JD,Cloud Run,asia-southeast1,4.8403393884634545,Hours
+res-U3CCWT2L,Cloud VPN,northamerica-northeast1,1.9802602872832724,Requests
+res-4DX4UZEY,Firestore,australia-southeast1,5.08035144563265,Requests
+res-JAL9EY6P,Compute Engine,europe-west1,4.891994917407878,Hours
+res-B4GZM2Q6,AI Platform,europe-west1,9.234324445680818,Hours
+res-012HZFAA,Cloud Interconnect,us-central1,4.088961458952482,Requests
+res-ELZMGAPV,Pub/Sub,asia-east1,3.145906093155952,Requests
+res-XACLYR7O,Cloud CDN,us-east1,3.279647112404581,Requests
+res-O0Y1GSUY,AI Platform,asia-east1,7.714723941969826,Hours
+res-S3LT44XO,Cloud Build,asia-east1,5.119577809314016,GB
+res-4FELBDAQ,Cloud Armor,us-east1,4.9197519763025666,Requests
+res-8DBLI7MV,Pub/Sub,asia-southeast1,7.672396801376145,Requests
+res-KI6SEH8K,Cloud VPN,southamerica-east1,7.039814518872355,GB
+res-QTQQHAC7,Pub/Sub,southamerica-east1,8.179918207596394,Requests
+res-4F4ZI2VT,Firestore,australia-southeast1,7.4973749331412884,Requests
+res-EJ3TCI72,Compute Engine,northamerica-northeast1,8.750921657208544,Hours
+res-27V25S4F,Cloud VPN,us-central1,1.9205901365772928,Requests
+res-T91EICVM,Cloud Load Balancing,southamerica-east1,8.258888699540705,GB
+res-251A50KH,Cloud Armor,europe-north1,6.250274973311658,GB
+res-3JSZVG7Z,Cloud Spanner,europe-west3,5.171037692368223,GB
+res-5O0LZKYC,BigQuery,europe-north1,7.489260091244222,Requests
+res-PGHLRRI4,Cloud Load Balancing,northamerica-northeast1,8.652438212716866,Requests
+res-E5DZLWUA,Dataflow,northamerica-northeast1,7.749819510782446,Hours
+res-A6LFJNRY,Compute Engine,southamerica-east1,9.974510890213335,Hours
+res-CWFW5Z7I,Cloud Dataproc,australia-southeast1,5.90987571716426,Requests
+res-UEL2KJBD,Cloud VPC,us-west1,7.340673335675103,GB
+res-2NWIUO2C,Cloud Load Balancing,asia-east1,2.3294414933837646,Requests
+res-TDYG7ESV,Cloud NAT,europe-north1,8.510815842047602,GB
+res-66L7XN4J,AI Platform,europe-west1,1.0647192742372382,Hours
+res-SG6WQFX8,Cloud Armor,us-west1,3.2894193978963937,GB
+res-6EL50YPV,Cloud CDN,europe-north1,2.029642380213094,GB
+res-ALHVTEHO,Kubernetes Engine,us-east1,7.614440968593151,Hours
+res-Y3DP4TQK,Cloud Run,us-west1,3.2033574065042556,Hours
+res-XGSQU6G9,Dataflow,europe-west1,4.7291941875825625,Hours
+res-JYW9QXTH,Cloud Functions,europe-west3,4.897140149780823,Hours
+res-M0XOPAGW,Cloud Armor,australia-southeast1,3.1708693804211183,Requests
+res-HLWAGRJX,Pub/Sub,us-east1,7.16044419878398,GB
+res-TH2HV714,Firestore,europe-west3,8.899621900730613,GB
+res-NGNWFF0O,Pub/Sub,asia-northeast1,2.2396848687805235,Requests
+res-UB3MG63E,Cloud NAT,us-west1,4.991130345448609,Requests
+res-P0IB37XB,Cloud Spanner,asia-southeast1,2.6324869714204127,Requests
+res-8DMDOAEB,Cloud Load Balancing,southamerica-east1,4.629731829360967,GB
+res-ZWIM5IQO,Cloud Load Balancing,southamerica-east1,2.319807936422556,GB
+res-ND973JKK,Cloud SQL,us-east1,6.959840405202172,Requests
+res-RMU6GKFR,Cloud Memorystore,asia-east1,3.759380758454307,GB
+res-4DS5ZYPH,Cloud Run,us-central1,4.466114511176066,Hours
+res-5K3QHZV3,Cloud Functions,asia-southeast1,6.6445487907380505,Hours
+res-N3JA77XL,Compute Engine,asia-northeast1,2.097130242825607,Hours
+res-SSBP7G7A,BigQuery,asia-east1,2.149361211464014,GB
+res-8EKE64Y9,Cloud Spanner,us-central1,8.810374684385078,Requests
+res-5JQE0V7N,Container Registry,us-west1,8.031786376439156,GB
+res-IGDCS3TU,Cloud Load Balancing,europe-north1,1.8098319354055474,GB
+res-UPEK7TGF,Cloud Armor,europe-west3,4.3487227836539875,Requests
+res-Q31L0E0M,Cloud Interconnect,us-central1,1.3924043963851678,Requests
+res-3DE1XB74,Cloud SQL,asia-northeast1,3.3331908062240294,GB
+res-WRHTSLS8,Cloud Endpoints,europe-west1,4.929048996075208,GB
+res-YAJ9RWIJ,Cloud Memorystore,us-east1,7.699989107903237,Requests
+res-J1A4NFH8,Cloud VPN,us-east1,6.169408147267193,GB
+res-EALEFOKP,Compute Engine,us-west1,2.074342565977351,Hours
+res-WN4BM9FD,BigQuery,australia-southeast1,6.799718215699244,Requests
+res-TATL6NKT,Cloud NAT,asia-southeast1,9.365682479653351,Requests
+res-OJK06WNM,Container Registry,europe-west3,8.544464930493394,Requests
+res-ASTO68FD,Cloud Dataproc,southamerica-east1,4.215582088501281,Requests
+res-F3P3S9SJ,Cloud Armor,europe-north1,5.009332137011819,Requests
+res-R96K0UAA,Dataflow,southamerica-east1,3.478758048933382,Hours
+res-UF72S2ZA,Cloud Build,us-central1,8.910132042007179,GB
+res-SPITPRK0,Compute Engine,us-central1,4.876084687452627,Hours
+res-KENC5DI4,Cloud Interconnect,europe-north1,2.00027491559446,GB
+res-N4DACW72,Cloud CDN,asia-southeast1,1.3702844039262843,GB
+res-UMDNFSOR,AI Platform,us-central1,3.3081741438622543,Hours
+res-PAQEKYLT,Container Registry,europe-west1,7.330359546261464,GB
+res-7WNF8X7W,Cloud VPC,asia-east1,2.4598401103928245,Requests
+res-183YWOLN,Cloud Armor,europe-west1,5.94045057506497,Requests
+res-QZSVFSSA,Cloud Spanner,southamerica-east1,9.870177020148022,Requests
+res-ACEAM0OK,Cloud Dataproc,australia-southeast1,9.610447336219584,Requests
+res-S463U44F,Cloud Memorystore,europe-west1,9.120261883568565,GB
+res-1MJM7FDN,Cloud CDN,europe-west3,4.859951289020337,GB
+res-5ZMFEUSN,Cloud VPN,southamerica-east1,2.789719892659615,GB
+res-0XZC95XI,Cloud Interconnect,us-east1,5.910318072823221,GB
+res-UYX9HR56,Cloud Build,us-east1,9.929983911232524,GB
+res-DJA0J2HT,Container Registry,us-east1,7.169711896673933,Requests
+res-YFTXHZ6V,Cloud VPC,us-west1,9.599645505253756,GB
+res-IF612JJD,Cloud Run,us-east1,6.875382748424861,Hours
+res-P48QXSH3,Cloud Build,southamerica-east1,4.350855584329437,Requests
+res-DMQNKYQI,Container Registry,europe-west3,9.228548765994585,GB
+res-W17TJLS5,Cloud SQL,northamerica-northeast1,3.329545579912404,Requests
+res-Y743O1KJ,Cloud Endpoints,northamerica-northeast1,4.559437244066572,Requests
+res-UOBIS97Y,Cloud Run,asia-northeast1,9.75010068038746,Hours
+res-IPSRXLS0,Cloud Spanner,europe-west1,6.250806899119471,GB
+res-028HLTIJ,Cloud NAT,europe-west1,7.440935467456217,Requests
+res-NOJL21YR,Cloud Functions,asia-east1,2.1445221445221447,Hours
+res-IPXAPWCU,Cloud Run,southamerica-east1,2.2735132741331214,Hours
+res-3MIS5OW4,Firestore,asia-northeast1,8.210092708627876,Requests
+res-4AA89AW0,Cloud Storage,northamerica-northeast1,2.378844292969126,GB
+res-50ENK9SD,Cloud Load Balancing,southamerica-east1,3.690029868040339,GB
+res-EL6QGI8H,Cloud VPC,europe-north1,4.669951103942648,GB
+res-I30ERORH,Compute Engine,northamerica-northeast1,9.970968805889404,Hours
+res-WZAXU5QI,Cloud CDN,us-west1,5.700994911268419,Requests
+res-BPP2I4JY,Cloud Spanner,asia-east1,2.850881033337043,Requests
+res-SXTAFMSQ,Cloud CDN,asia-southeast1,4.510270593224009,GB
+res-6QQFCS6P,Kubernetes Engine,southamerica-east1,2.792675917308944,Hours
+res-3XQFDWRL,Pub/Sub,us-east1,2.6299028869962773,GB
+res-332C4VUK,BigQuery,europe-north1,6.410077147637656,GB
+res-9BI125KP,Compute Engine,australia-southeast1,4.347634740002107,Hours
+res-WSIQKZD2,Cloud SQL,northamerica-northeast1,4.576842359628179,GB
+res-S9RSLPXV,Cloud VPC,us-central1,2.518871421825557,Requests
+res-LHYKHUU8,Compute Engine,us-west1,7.691125624279677,Hours
+res-M8RGW39R,Cloud Storage,europe-west3,9.621151871290133,GB
+res-LXFL51RN,Cloud Dataproc,europe-west1,4.2093966293062515,GB
+res-QW1X0I92,Compute Engine,asia-east1,7.518382352941177,Hours
+res-ZRV6SYR0,Cloud Functions,asia-east1,3.684939734580245,Hours
+res-DYNXWF06,Cloud Storage,us-west1,9.531707994619032,GB
+res-4GSM5UB0,Cloud Load Balancing,us-west1,5.940362355686309,Requests
+res-5YOKEQSZ,Cloud Armor,us-east1,4.719928398939494,Requests
+res-FJ60VPX8,Cloud VPC,northamerica-northeast1,6.321548233980176,Requests
+res-IE6CLT4T,Cloud Build,us-west1,6.6501808331378,GB
+res-42IIGA5O,BigQuery,us-west1,2.2206461456506834,GB
+res-R88AAWSC,BigQuery,us-east1,8.101737408018169,Requests
+res-3INHYCC5,Firestore,europe-north1,3.7200003651534095,GB
+res-CX98PG3J,Cloud CDN,asia-southeast1,7.709816398025257,GB
+res-JI5I18V9,Cloud Storage,europe-west1,5.970405999375466,GB
+res-BVU9L5PE,Dataflow,europe-west1,4.108556351300415,Hours
+res-BI1A8DVI,Cloud Memorystore,europe-west1,2.0797506977312517,GB
+res-A6QRE83W,Compute Engine,europe-west1,3.505725821447225,Hours
+res-IVCT1BUF,Cloud Data Fusion,southamerica-east1,4.870314014209646,GB
+res-BX65RY02,AI Platform,northamerica-northeast1,3.3784942330627574,Hours
+res-FNMVRLU5,Cloud SQL,asia-southeast1,5.840579209945948,GB
+res-K3BCF3R1,Firestore,asia-east1,4.380761890854725,Requests
+res-5DH5XK7R,Cloud VPN,asia-northeast1,8.139073223299869,Requests
+res-OIFGN9S6,Cloud CDN,australia-southeast1,4.700059823309127,Requests
+res-QFCBS0OP,Cloud Storage,southamerica-east1,8.489432840942666,GB
+res-HH25CATI,Cloud Armor,us-west1,4.85874921912959,Requests
+res-R75ZLOMH,Cloud Memorystore,us-central1,8.761553241533145,Requests
+res-D8Z8BVYA,Cloud Storage,europe-west1,8.820232748828357,GB
+res-NIS6F5IW,Cloud Functions,europe-west3,4.807987711213518,Hours
+res-9DJ03H48,Container Registry,asia-east1,7.00254093674079,GB
+res-3SQHP1DE,Cloud Armor,europe-west1,7.192606652587436,GB
+res-07FYPZ25,Kubernetes Engine,europe-west3,5.9969558599695585,Hours
+res-51VG0KX4,Kubernetes Engine,asia-northeast1,7.7991886409736315,Hours
+res-EBIEIX2P,Cloud Data Fusion,europe-north1,5.529165031855465,GB
+res-6ACV3TGJ,Container Registry,asia-east1,8.20877542449309,Requests
+res-6TMZ7XGI,Cloud Interconnect,us-central1,5.333031426153902,GB
+res-ND8F0M4A,Cloud Run,asia-east1,3.7942237518406863,Hours
+res-KEQ8NILK,Dataflow,southamerica-east1,2.8592305492899577,Hours
+res-XQ207VHQ,Cloud Data Fusion,asia-southeast1,4.989213978067779,GB
+res-SJ11891I,Cloud CDN,asia-southeast1,5.780381998592886,GB
+res-H19C9MGQ,Firestore,australia-southeast1,3.5685718136037194,Requests
+res-XIM3O9P0,Pub/Sub,asia-northeast1,2.3697612939072297,Requests
+res-05LVI8W6,Cloud Data Fusion,asia-east1,3.680211778803074,GB
+res-X8HLQJGR,Kubernetes Engine,southamerica-east1,9.512195121951219,Hours
+res-NG4EDZQN,Compute Engine,asia-east1,2.446208885853778,Hours
+res-AK01OOOD,Cloud Build,asia-northeast1,8.949906129348618,Requests
+res-X0MRQ1EA,Pub/Sub,us-west1,9.370832807976626,GB
+res-QC42LBFL,Cloud Interconnect,europe-north1,1.440008913339843,GB
+res-VK89NCIB,AI Platform,asia-east1,5.128902938128683,Hours
+res-KH6Q1KUH,Cloud Build,europe-west1,6.9303807793959304,GB
+res-R4MY6SNT,AI Platform,australia-southeast1,1.6783202975563163,Hours
+res-ZOGT34FS,Kubernetes Engine,us-west1,3.7835702341636104,Hours
+res-F9SA2UW2,Firestore,us-west1,6.63025143662455,Requests
+res-PEEXNBZM,Cloud Endpoints,europe-north1,2.974618957004658,GB
+res-GTEJU4UK,Cloud NAT,northamerica-northeast1,8.270990307655714,Requests
+res-WFOF16UH,Cloud Load Balancing,europe-west3,8.94957747376181,Requests
+res-2SCCW6WM,Pub/Sub,southamerica-east1,1.0796370930212837,Requests
+res-QD3IBKRP,Cloud Run,australia-southeast1,5.771408762150894,Hours
+res-86KNN8SR,AI Platform,europe-west3,4.7835102145677535,Hours
+res-1055YKL2,Cloud VPN,asia-northeast1,9.058840852491342,Requests
+res-WAAIIIM2,Cloud VPC,asia-east1,9.549509816746589,GB
+res-F1AKU3HS,Cloud Build,us-east1,5.509486589099887,Requests
+res-GL3BFL4Z,Cloud Interconnect,asia-southeast1,1.5108468953738525,GB
+res-4ZVRCGH1,Cloud Functions,europe-west3,6.33348606563005,Hours
+res-VH7R6G7G,Cloud VPC,europe-west1,3.0899059638618334,Requests
+res-IO7OE2QW,Cloud NAT,asia-east1,1.2308889327234072,Requests
+res-HI37MWQ9,Firestore,us-east1,8.249124744901264,Requests
+res-XXMU8Z57,Compute Engine,asia-east1,9.13659793814433,Hours
+res-G8DQRSLB,Kubernetes Engine,europe-north1,4.008878404129986,Hours
+res-YB8GRSNJ,Cloud Functions,europe-north1,1.5440180586907448,Hours
+res-Q18AS5C1,Dataflow,asia-northeast1,3.1980575015883113,Hours
+res-NNEGV70F,Container Registry,asia-southeast1,2.4406510860150195,Requests
+res-OGI8DBG9,Cloud NAT,southamerica-east1,4.440244837653843,GB
+res-B4TR1ASK,Cloud Storage,us-central1,1.2289756003759036,GB
+res-3UA97I0E,Pub/Sub,europe-west1,7.191222345236852,GB
+res-VTW7EGMW,Firestore,europe-west3,3.1376989411971343,Requests
+res-2RR6XXID,Cloud VPC,asia-northeast1,7.929978174187127,GB
+res-3JI3YHI8,BigQuery,asia-southeast1,4.856545128511655,Requests
+res-BZ5W9M5K,AI Platform,asia-northeast1,9.00709219858156,Hours
+res-F3AE7OUB,Cloud Memorystore,europe-north1,2.304147465437788,GB
+res-359KKTUA,Cloud Spanner,southamerica-east1,1.7894959148657126,Requests
+res-1MDPME6E,Cloud VPC,us-west1,2.458687796971829,Requests
+res-EWB6WO2A,BigQuery,us-east1,8.488377831515571,Requests
+res-AG72N60A,Cloud Build,us-central1,6.659454083584363,GB
+res-GYU2G1O4,Cloud Endpoints,australia-southeast1,7.719772396520547,GB
+res-X0KL98G2,Cloud Load Balancing,europe-north1,2.6294207690008116,Requests
+res-HMB0HL0N,Compute Engine,europe-west1,4.340603985755387,Hours
+res-RL3ZN00U,Cloud Armor,asia-east1,9.853651989308297,GB
+res-U7QQJ58L,Cloud Storage,europe-west1,2.7304867865476297,GB
+res-6B2CMM2G,Cloud Interconnect,europe-west1,6.439692854649498,GB
+res-4TYSS5S3,Cloud Endpoints,asia-northeast1,1.390531795816402,Requests
+res-Y50DHQFX,Cloud Run,us-central1,2.564471572778513,Hours
+res-0EVT01ZJ,Container Registry,southamerica-east1,5.300321361428766,GB
+res-BN0T44IH,Cloud Dataproc,asia-southeast1,6.2995307295748875,Requests
+res-BPLHVSWK,Cloud Build,asia-southeast1,7.6301531744846525,GB
+res-7XIEH2GK,Pub/Sub,us-west1,5.650387082995384,Requests
+res-1J7E15GY,Cloud Run,southamerica-east1,9.264191986039402,Hours
+res-0N5EXOOX,Cloud NAT,asia-southeast1,6.999784893514222,Requests
+res-BUSP3LSD,Dataflow,asia-southeast1,7.454764776839565,Hours
+res-0564S9TF,Cloud Storage,us-east1,8.279590483233829,Requests
+res-43HSMX9Z,Cloud SQL,asia-northeast1,2.3404686967422004,Requests
+res-ON0OFWM0,Cloud VPN,asia-southeast1,3.3296780242556947,Requests
+res-736OPXF9,Cloud Run,australia-southeast1,9.728506787330316,Hours
+res-FQYG4I9V,Cloud CDN,us-west1,4.136062489995563,GB
+res-95M0B8PU,Cloud Run,asia-east1,4.017971758664955,Hours
+res-YQ03U4NW,BigQuery,australia-southeast1,2.6705540752342176,Requests
+res-3ECMMHD3,Cloud Armor,asia-east1,7.810541556568856,Requests
+res-YDYYGRBW,Cloud Armor,us-west1,2.3107921311777093,Requests
+res-T4P2WKQB,Cloud CDN,australia-southeast1,9.680446186264161,GB
+res-KA8S76JP,Cloud Dataproc,asia-northeast1,9.489465663417162,Requests
+res-HUV1NEIA,Cloud VPN,us-central1,4.860648785056932,Requests
+res-TMUUSOKX,Cloud Memorystore,australia-southeast1,5.020206763512378,Requests
+res-SF4TOUWB,Cloud Spanner,asia-northeast1,2.5185360867822033,Requests
+res-M10NG09Z,Compute Engine,us-east1,5.770225341706687,Hours
+res-LHH3C6YV,Cloud VPC,europe-west3,7.229852552514258,Requests
+res-NCB7MZNO,Cloud NAT,us-east1,5.6318095106088855,GB
+res-NPBLNHIG,Cloud Run,europe-west1,1.8401624229670595,Hours
+res-82OZQF0P,Cloud Interconnect,europe-west1,7.08398159488894,GB
+res-YHWPU7BD,Cloud NAT,asia-northeast1,1.89948951875689,Requests
+res-X5BAACYY,Cloud Functions,us-west1,1.2402691222921463,Hours
+res-WM0B0C31,Cloud Data Fusion,asia-east1,3.699081688641813,GB
+res-FCXPJQYL,Cloud Interconnect,europe-west1,2.0617879533196612,GB
+res-38ISYK8S,Cloud Spanner,us-west1,6.4304841016258925,Requests
+res-E8NJ0KAF,Cloud VPN,us-east1,5.709427404338325,Requests
+res-1OOHFVAM,Firestore,asia-northeast1,2.829803510500788,GB
+res-A9LFGMQ4,Cloud Storage,northamerica-northeast1,2.259755899577009,Requests
+res-PDEQJ7U4,Cloud Load Balancing,asia-northeast1,9.2992490880739,GB
+res-LWGX075A,Cloud Dataproc,southamerica-east1,9.560225306575527,Requests
+res-65HI6BOX,Cloud Load Balancing,us-east1,7.840656153204358,Requests
+res-IOPJEVUT,AI Platform,europe-west1,9.661458333333334,Hours
+res-AQX7XE3J,Cloud Load Balancing,us-west1,8.939848334433488,Requests
+res-O0TIM29P,Container Registry,asia-east1,7.230786500037417,GB
+res-3JKQG3E4,Firestore,us-central1,4.084542319326436,Requests
+res-TDS8CF7O,Cloud Storage,asia-east1,1.841392277626436,Requests
+res-KSGEF76B,Cloud Load Balancing,us-west1,7.660494002072202,Requests
+res-7HPPI6FR,Cloud Run,europe-west1,8.169747317076704,Hours
+res-R357HHSJ,BigQuery,us-east1,5.040756131917975,Requests
+res-VVSWUAAE,Cloud VPC,us-central1,1.1306014234271922,GB
+res-5YX2EPSC,Cloud Build,europe-west1,5.709969698555289,GB
+res-URCNWFQT,Container Registry,southamerica-east1,3.220053870831964,GB
+res-BUIL1EJV,Cloud Spanner,asia-east1,6.201460032897625,Requests
+res-VH870SCG,Cloud Functions,asia-southeast1,5.25795437368506,Hours
+res-QKN93IUQ,Cloud Functions,asia-southeast1,4.788982674366948,Hours
+res-BZBXUZYI,Pub/Sub,australia-southeast1,7.659014990909835,GB
+res-8OXJAS77,Container Registry,us-west1,1.8799168019738457,GB
+res-4IJ5Z6XM,Cloud CDN,australia-southeast1,2.509156219185801,Requests
+res-4RM5Q210,Cloud CDN,asia-northeast1,3.7200196195364925,Requests
+res-K36OUS3E,Cloud Dataproc,europe-west1,4.330118958890146,Requests
+res-ZCBXMI9R,Cloud Interconnect,us-central1,4.450456238565831,GB
+res-B8DX6CAK,Cloud Build,northamerica-northeast1,9.839426202831902,Requests
+res-H2ADSWPM,Cloud Build,europe-west1,2.1174155802695958,GB
+res-Z6YLMLP0,Cloud Run,asia-southeast1,9.052156743646455,Hours
+res-A1U5Y9Z5,Cloud VPC,europe-west3,7.600233299521188,Requests
+res-RD9ZXRO7,Cloud Functions,us-west1,7.817690227887216,Hours
+res-X4V3GS0X,Cloud Dataproc,us-east1,2.9592263271806605,Requests
+res-QZVTIOPY,Cloud Storage,asia-east1,8.59048278757603,Requests
+res-V8M6PWQA,Container Registry,asia-southeast1,2.7402687105444925,GB
+res-3ZENSZLY,Cloud Memorystore,asia-southeast1,1.7701426562186056,GB
+res-RN9QSQUX,Cloud Functions,europe-west1,1.8313253012048192,Hours
+res-HZFHS19U,Cloud Load Balancing,asia-southeast1,9.370152495338447,Requests
+res-RMKORSAL,Cloud Run,europe-west1,7.4881170018281535,Hours
+res-SRHDS40W,Pub/Sub,southamerica-east1,7.803217053576179,Requests
+res-4TY3J9IY,Cloud SQL,us-central1,6.149507786354313,Requests
+res-A8ISV5AK,Firestore,europe-west3,3.1694694999259583,GB
+res-C2XM3T1J,Dataflow,asia-east1,6.891730664249209,Hours
+res-YO1RR5X7,AI Platform,europe-west1,6.094885988794787,Hours
+res-JZACY5C6,Cloud Build,asia-east1,4.158480938901334,Requests
+res-D21R9SB1,Cloud Storage,europe-west3,2.270749339925536,Requests
+res-WU10MTCT,BigQuery,southamerica-east1,3.6306040916527946,GB
+res-9VSL8AKL,Cloud CDN,asia-southeast1,2.3893931305020213,GB
+res-XQ2SNANY,Cloud SQL,europe-north1,8.149915093763617,Requests
+res-DM1O00MA,Compute Engine,asia-northeast1,6.182756836719757,Hours
+res-1KZU3DQJ,Cloud CDN,us-east1,3.821209187613088,Requests
+res-J34Y24JL,Cloud NAT,europe-west1,6.859893734318802,Requests
+res-88VX0F0Q,Pub/Sub,asia-northeast1,5.708900044230882,GB
+res-0C0LFDHN,Cloud Interconnect,asia-southeast1,7.85981208669786,GB
+res-PN87VCFD,Cloud CDN,europe-north1,9.550414527185598,Requests
+res-J5Y0L80C,Cloud Run,us-central1,3.053221288515406,Hours
+res-WYVJMQ5V,Cloud Endpoints,southamerica-east1,6.6506196554506385,GB
+res-46F0DI7D,Cloud Functions,australia-southeast1,6.516220028208744,Hours
+res-AUBOWRG6,Pub/Sub,southamerica-east1,5.30004531263322,GB
+res-V6XDWUHS,Cloud Build,us-west1,1.8233273698580608,Requests
+res-A2IYLGCP,Cloud Build,asia-southeast1,7.928532576127742,Requests
+res-YM61GD4T,AI Platform,asia-northeast1,9.621126136005262,Hours
+res-B1KP68K8,Cloud Functions,asia-southeast1,6.523887973640856,Hours
+res-456UVDXI,Cloud Build,asia-east1,3.0897635079938968,Requests
+res-N5X9BFE3,AI Platform,asia-east1,9.549980087614497,Hours
+res-919DA5VW,Cloud Dataproc,europe-north1,3.3174919515560326,Requests
+res-DE1PLN2D,Cloud NAT,southamerica-east1,9.790424754873758,GB
+res-ZVWW1WO8,BigQuery,asia-east1,7.9296084314548825,GB
+res-OXE22REJ,Cloud Endpoints,asia-east1,3.7598934098984356,Requests
+res-ILI945FI,Cloud Run,australia-southeast1,3.939338469459957,Hours
+res-MDO55NUJ,Cloud Run,europe-north1,2.8900051114269507,Hours
+res-XRQLR0TM,BigQuery,us-west1,2.951079650401492,GB
+res-VP7PCV8U,Cloud Endpoints,australia-southeast1,5.549652687341254,GB
+res-1JUX8LS9,Cloud Functions,us-central1,3.3361558001693483,Hours
+res-PVXWL5C0,Dataflow,us-central1,7.633649217723402,Hours
+res-1YJWKW8I,Cloud CDN,europe-north1,8.6511612813454,Requests
+res-G71C069R,Pub/Sub,europe-west1,8.470550172455246,Requests
+res-39FWQC69,Cloud Storage,europe-north1,1.5401473822737557,GB
+res-3PG1IW3C,Container Registry,asia-east1,3.7702586501275857,Requests
+res-PJBYZUOO,Cloud Dataproc,us-east1,1.350822369512284,Requests
+res-67NUV63U,Pub/Sub,europe-north1,8.629964497943394,GB
+res-5QMXZ068,Pub/Sub,asia-southeast1,1.5399563130840113,GB
+res-DJYS3EO0,Cloud Build,europe-north1,4.626483854712605,GB
+res-K8RTFPZB,Firestore,asia-northeast1,3.4714960893387428,GB
+res-LMD14FLO,Cloud Load Balancing,europe-north1,5.366805361754251,Requests
+res-1L3R61L2,Cloud Storage,northamerica-northeast1,8.880941428842377,Requests
+res-6P1VN6A6,Cloud Run,australia-southeast1,5.935944750446905,Hours
+res-8IM8M8TY,Compute Engine,asia-east1,9.198536994592288,Hours
+res-CFVZ9YM8,Cloud VPC,europe-north1,1.1198028895626204,Requests
+res-RZPR26RG,Cloud Storage,us-central1,4.339925602413679,GB
+res-0D7YRCPL,Cloud Data Fusion,us-west1,6.96061378496894,GB
+res-IK64CSKN,Kubernetes Engine,us-west1,8.18973862536302,Hours
+res-K7ZK8W1L,Cloud CDN,europe-west3,9.390707471048824,GB
+res-78Q0LVMD,Cloud Spanner,southamerica-east1,2.6098847768224975,GB
+res-JWK1VY6C,Cloud VPC,southamerica-east1,7.50183055718016,GB
+res-S7Q4AYVH,Kubernetes Engine,us-central1,5.3186324842138,Hours
+res-0DCGVMQZ,Dataflow,australia-southeast1,1.0480349344978166,Hours
+res-67MMOXFA,Cloud VPN,asia-northeast1,1.2511673124819644,GB
+res-8YQ9D8TD,Kubernetes Engine,europe-west1,7.256637168141593,Hours
+res-QMUAHM07,BigQuery,us-west1,9.826871449201988,Requests
+res-O6M9SSN4,Cloud Functions,asia-northeast1,3.664596273291925,Hours
+res-LHZFUPDP,Cloud VPN,asia-southeast1,2.0988151964937583,GB
+res-AOZJGYUX,Pub/Sub,europe-west3,9.989397882330264,Requests
+res-NFHPGG0Z,Firestore,northamerica-northeast1,5.5400496289850105,Requests
+res-KRBRGY62,Compute Engine,us-east1,6.0994746432269995,Hours
+res-L0UE4NJN,Cloud Load Balancing,europe-west3,4.189926713135732,GB
+res-YDT1D7I0,Cloud NAT,asia-southeast1,2.900184718366537,Requests
+res-LSZORKYT,Cloud Endpoints,us-east1,5.179879550000189,GB
+res-TOM757KG,Compute Engine,asia-northeast1,6.996838777660696,Hours
+res-P3K1XB02,Kubernetes Engine,northamerica-northeast1,8.167317694791913,Hours
+res-Q9JMMDUX,Cloud SQL,northamerica-northeast1,7.650027152784138,Requests
+res-HGKJZW45,AI Platform,asia-northeast1,4.060653133071625,Hours
+res-5V6UFGIT,Kubernetes Engine,europe-west1,8.688607594936709,Hours
+res-CDVJC43F,Cloud Run,asia-southeast1,9.721614389325602,Hours
+res-QMCYY81X,Cloud Endpoints,australia-southeast1,7.9290714405694045,Requests
+res-VUSTFBR7,Cloud Load Balancing,asia-northeast1,4.640494754522925,GB
+res-4PZ1KJHH,Cloud Functions,asia-northeast1,5.528036760351959,Hours
+res-THEHRU3S,BigQuery,europe-west3,6.30951201568202,GB
+res-F13OGCS1,Cloud Memorystore,europe-west3,1.3299682566453237,GB
+res-KGO1KFI6,Cloud Armor,asia-southeast1,8.229132052487135,GB
+res-00VD7NNT,Cloud VPC,europe-west1,3.1992993169556785,Requests
+res-GCNCHXF4,Cloud Endpoints,us-central1,9.67749457827111,Requests
+res-UMMHRIG7,Cloud SQL,asia-southeast1,3.1441048034934496,GB
+res-O249RCT8,Cloud Interconnect,us-east1,9.570820044930427,Requests
+res-O5HIQONO,Cloud SQL,southamerica-east1,5.350267432811501,GB
+res-MSIXWNK6,Cloud Run,southamerica-east1,8.347474399119008,Hours
+res-9L80VK58,Cloud Dataproc,asia-northeast1,3.8895728776917307,Requests
+res-KNQJEPTH,Compute Engine,us-central1,7.412771243938515,Hours
+res-BHG77DRY,AI Platform,asia-southeast1,9.699930997826561,Hours
+res-CGVIM3VM,Dataflow,us-central1,5.738267836703548,Hours
+res-4PLMEJQY,Pub/Sub,asia-southeast1,1.9084509033334276,Requests
+res-X0NWEN6B,Cloud Interconnect,australia-southeast1,7.420500331956074,GB
+res-YA2CNX3Q,Cloud Run,asia-southeast1,9.357035349933648,Hours
+res-7L8FKGV4,Cloud NAT,europe-west3,9.009993983895875,Requests
+res-L83XSLB2,Cloud Load Balancing,us-west1,4.4103195270679,Requests
+res-ORVHD3QJ,Cloud Dataproc,us-east1,8.380056040599813,Requests
+res-WNYYXOZ8,Cloud Interconnect,asia-east1,2.440082823949512,GB
+res-OPAHBCNW,AI Platform,us-east1,3.219975324149496,Hours
+res-9BXRHYAB,Cloud Armor,asia-northeast1,3.487917361020586,GB
+res-IFIVJIKO,Container Registry,europe-west1,6.640078890068798,Requests
+res-N63N1THH,AI Platform,australia-southeast1,3.7984778246455586,Hours
+res-YBFM0HGL,Cloud CDN,us-central1,2.2005250403194974,Requests
+res-0IP8J7AC,Compute Engine,northamerica-northeast1,8.91433806688044,Hours
+res-W2V0JO7D,Cloud Data Fusion,europe-west1,8.680735860530469,Requests
+res-GGDLBTZY,AI Platform,northamerica-northeast1,3.8394793926247286,Hours
+res-P764A8A1,Cloud Dataproc,us-central1,9.899799041938032,GB
+res-M3J3HSIX,Container Registry,asia-northeast1,2.759169233161144,GB
+res-0HQNQVI5,Cloud CDN,asia-east1,9.221484446910294,GB
+res-35L3HOZL,Compute Engine,europe-west3,9.002327544790079,Hours
+res-AUEOBCLI,Cloud Endpoints,us-west1,6.48965938402924,GB
+res-P7E29M8B,Cloud Data Fusion,us-east1,3.320849500747328,Requests
+res-ZCUUTLGI,Cloud Memorystore,asia-northeast1,8.570447330783315,GB
+res-QL123BDS,Cloud Load Balancing,asia-southeast1,6.979081749446657,GB
+res-L6L55VM8,Cloud Functions,southamerica-east1,3.839508542906508,Hours
+res-2PQ8JLFF,Cloud CDN,us-central1,2.221347850123768,Requests
+res-XUQR0FEN,Pub/Sub,asia-northeast1,7.910006715916722,GB
+res-0XF3LPGM,Cloud SQL,southamerica-east1,6.219926558506908,GB
+res-K77K7HI1,BigQuery,us-central1,6.950444642574651,GB
+res-B6UNMR1R,Compute Engine,us-west1,1.6769303647560398,Hours
+res-XCONMZ4R,Cloud SQL,asia-southeast1,4.340524555374556,Requests
+res-F5EMGMM8,Cloud SQL,northamerica-northeast1,5.5999833793336995,GB
+res-O3VMKAIQ,Cloud Interconnect,asia-east1,6.330415428472354,Requests
+res-WNBNYM8O,Cloud CDN,northamerica-northeast1,7.359144777099315,GB
+res-LOBNLX91,Cloud Run,us-east1,7.14064914992272,Hours
+res-04X4P614,Cloud Storage,europe-west1,1.0825886713517678,GB
+res-09NGMZMO,Cloud Storage,us-east1,3.4693574006409715,Requests
+res-HPZG31IQ,Pub/Sub,asia-southeast1,8.530347650872091,GB
+res-6KO0D3WF,Cloud Memorystore,us-central1,3.5495458598803213,GB
+res-BIUTYIMI,Cloud Spanner,us-east1,3.6603037139314196,GB
+res-D1HIUXNT,Cloud Dataproc,us-east1,3.97990184787195,GB
+res-AFB773PU,Pub/Sub,europe-north1,3.7298336770891014,GB
+res-4N1DTK2I,BigQuery,us-east1,9.160745147123649,Requests
+res-SFJXVKKV,Firestore,us-west1,9.599684548263255,Requests
+res-OYTZUKIA,Cloud Data Fusion,us-east1,9.28054464876696,GB
+res-WLX7A2R1,Cloud Storage,asia-east1,2.9207757973227038,Requests
+res-HX66EBRY,Dataflow,asia-northeast1,1.5195884447962011,Hours
+res-7UGY460K,Pub/Sub,southamerica-east1,4.475105340962801,Requests
+res-13MDNGII,BigQuery,europe-west3,8.889539649149944,GB
+res-ASCHOJSB,Kubernetes Engine,europe-west3,1.3342057992824718,Hours
+res-M3ZBKI2V,Cloud Memorystore,us-central1,1.0800061595190003,Requests
+res-ZVJ578GN,AI Platform,asia-southeast1,5.106916164097797,Hours
+res-6EVRQG86,Cloud Interconnect,northamerica-northeast1,7.030407460270992,GB
+res-XE6UW387,Cloud Load Balancing,us-east1,7.019720767323753,GB
+res-6OMQ4VML,Cloud Armor,northamerica-northeast1,2.9389569694141855,GB
+res-W2W76LHZ,Cloud Interconnect,asia-southeast1,1.9802205926656928,Requests
+res-XKCDKTD2,Cloud Armor,northamerica-northeast1,7.140514424210717,GB
+res-JIXXZX0J,Cloud Build,australia-southeast1,1.2436558744973558,GB
+res-JS3UWAGV,Cloud Armor,australia-southeast1,6.879241789624924,GB
+res-ZA5L8Z41,Cloud VPC,europe-west3,1.7998903503024801,Requests
+res-V7ARIHDE,Cloud CDN,asia-southeast1,4.050355631418944,GB
+res-J6ZAWPRX,Dataflow,asia-east1,9.460458240946044,Hours
+res-83N992IF,Compute Engine,europe-west3,5.07042103175062,Hours
+res-WK1ERI38,Compute Engine,asia-east1,4.611374375806897,Hours
+res-6KHDCRDB,Kubernetes Engine,europe-west1,5.67366418582919,Hours
+res-EM2XFZ8L,AI Platform,asia-east1,8.17488818037439,Hours
+res-G09747ZS,AI Platform,asia-east1,7.6375404530744335,Hours
+res-6BOEVI0R,Cloud SQL,europe-west3,2.430260244314081,GB
+res-NXRJ4YNL,Cloud VPC,us-central1,6.549303431450902,Requests
+res-GZEVM27G,BigQuery,europe-north1,6.590319168001109,Requests
+res-9N3H6DQ3,Cloud Functions,europe-west1,8.531265147842946,Hours
+res-VTF7HJFJ,Cloud Armor,northamerica-northeast1,2.3812148856050728,Requests
+res-MT5KX17K,Cloud Armor,asia-east1,7.500325519090307,Requests
+res-MUK4Z2BS,Cloud Interconnect,us-west1,8.409890137255719,Requests
+res-ZKMC08Q6,Cloud VPN,us-central1,5.910548542113592,GB
+res-JVK1HOLG,Cloud Run,europe-north1,6.470500976945541,Hours
+res-IFBHPEQV,Pub/Sub,europe-west1,1.1403988511701846,GB
+res-H40WACZG,Cloud Functions,us-west1,6.6532697090871,Hours
+res-1WUR8G93,Cloud Interconnect,europe-west1,1.1098348133337275,GB
+res-TZCL1KUV,Dataflow,europe-west3,6.428313470566993,Hours
+res-C7QGGDW5,BigQuery,europe-west3,7.540427106523238,Requests
+res-73GWCHWA,Cloud Dataproc,us-central1,8.06386479965271,GB
+res-EO8OTO8A,Pub/Sub,asia-southeast1,1.6698360189423669,GB
+res-73ZAL0VC,Cloud Build,asia-northeast1,4.74971604659993,GB
+res-YLWPCS4J,Firestore,europe-west1,4.3596407626776745,GB
+res-P1D6Y54C,Cloud VPN,us-east1,4.370233702773696,GB
+res-P7GN3K3R,Cloud NAT,europe-west1,5.74895008008528,GB
+res-MZB1S515,Cloud Storage,southamerica-east1,6.399791075866196,Requests
+res-1T4FT6CF,Cloud Run,europe-west1,3.4427491747869796,Hours
+res-90LFZLNG,Cloud VPC,northamerica-northeast1,4.830000858719679,Requests
+res-8N8FWB7N,Cloud Memorystore,europe-west1,3.900243779540294,Requests
+res-EN9HYT2Z,Cloud Data Fusion,australia-southeast1,3.9773414547638914,Requests
+res-5L671N5R,Cloud Dataproc,europe-north1,2.179612304651609,GB
+res-1M0Q8CHS,Cloud Spanner,asia-southeast1,1.2804513304271548,Requests
+res-J6HX9Q39,Cloud Functions,asia-east1,8.870747109847283,Hours
+res-WXMB7NAK,AI Platform,northamerica-northeast1,6.093205171990455,Hours
+res-170DHBTE,Kubernetes Engine,australia-southeast1,5.142609180037597,Hours
+res-Z5B8KSYG,Cloud Storage,southamerica-east1,6.500173664606282,GB
+res-29Q20CVB,Cloud Endpoints,asia-northeast1,6.131348441568567,GB
+res-GXCYBT0U,Cloud Load Balancing,northamerica-northeast1,5.1180791205317195,GB
+res-UGRRL92J,Compute Engine,us-west1,8.232616436450874,Hours
+res-OT3AHW3P,Cloud Armor,asia-southeast1,3.548834508286632,Requests
+res-302U0L3S,Cloud VPC,us-east1,8.793774654938757,GB
+res-34QKC3L8,Pub/Sub,europe-west3,8.35945797951965,GB
+res-7KU20OYT,Cloud Endpoints,asia-southeast1,7.500526519474377,Requests
+res-53MWIOTB,Firestore,us-central1,7.3602128100278374,GB
+res-EYHDF3I5,AI Platform,southamerica-east1,3.118544023610428,Hours
+res-DTA164QF,Cloud Interconnect,us-west1,8.90025962752543,Requests
+res-WBZ9MQQ6,Cloud Data Fusion,asia-southeast1,8.689363116772725,Requests
+res-736606E0,Cloud VPN,asia-east1,2.8200606799263546,Requests
+res-3SESG8V7,Cloud Memorystore,asia-east1,1.5403466991581745,GB
+res-DFQJABAV,Firestore,europe-west3,3.2604705282086703,Requests
+res-IP58UFOC,Cloud Load Balancing,asia-northeast1,6.18997464810173,Requests
+res-DXFGDOXR,Cloud SQL,europe-west3,4.929567246068841,Requests
+res-B5CBCS7N,Cloud Build,europe-west1,3.2707741303571454,Requests
+res-89970DYQ,Cloud Interconnect,northamerica-northeast1,3.080389871796403,GB
+res-2AKD3D5G,Cloud CDN,asia-northeast1,1.2894002565010136,GB
+res-283P4R0H,Firestore,northamerica-northeast1,7.179901207024593,GB
+res-4DJD3851,Cloud CDN,europe-west1,2.419104844293665,GB
+res-M9M70ZPZ,BigQuery,asia-east1,4.440389210566335,Requests
+res-4NROFVST,Cloud Run,us-east1,4.375,Hours
+res-7HJ4T115,Cloud Endpoints,asia-east1,3.4501733078676873,Requests
+res-3LCAI3LD,Cloud VPC,europe-north1,1.8394719138916917,Requests
+res-WCPBCXOU,Cloud Run,us-central1,8.281780002240087,Hours
+res-6J904SEE,Cloud VPC,us-central1,8.499715701405247,GB
+res-C7XKMCFZ,Cloud Memorystore,asia-east1,8.208685999722492,Requests
+res-4B0XP5WC,Pub/Sub,northamerica-northeast1,7.547926181511016,Requests
+res-UDEMX028,Cloud CDN,europe-west1,7.371007371007371,GB
+res-91ZZKPJI,Cloud Run,asia-northeast1,1.6024864627161026,Hours
+res-JVDFHO7N,Cloud Data Fusion,southamerica-east1,6.029630198748472,GB
+res-0218J7D8,Cloud Load Balancing,europe-north1,7.8384603668171495,Requests
+res-JTYGDNH2,Cloud Run,us-central1,9.17002451843435,Hours
+res-Y7Q58WZT,Cloud Storage,asia-northeast1,2.2006956887828393,GB
+res-3UMQCQ7L,Cloud NAT,europe-north1,8.04953408913478,Requests
+res-18VH12GB,AI Platform,europe-north1,4.442718272984082,Hours
+res-JN0AHW8I,Cloud Memorystore,australia-southeast1,3.089932648247872,Requests
+res-Q146W4NW,Cloud Armor,northamerica-northeast1,3.3612931811584237,GB
+res-RY520DKS,Cloud Armor,northamerica-northeast1,3.261898409248322,GB
+res-FIFHP5ZQ,Dataflow,southamerica-east1,2.416267942583732,Hours
+res-VIBAAJU5,Cloud Run,europe-west3,1.762178912735611,Hours
+res-1YDLUFQT,Cloud Run,northamerica-northeast1,6.079929666916906,Hours
+res-4SLUER38,Cloud SQL,us-east1,3.0884433555333173,GB
+res-QF6RILJO,Cloud Spanner,asia-southeast1,9.099222265479995,GB
+res-DMFUA1DF,Cloud Interconnect,us-east1,6.100381913482548,Requests
+res-F1XQDNVO,Cloud Dataproc,asia-northeast1,6.521517432546699,Requests
+res-MOZFAE74,BigQuery,europe-west3,5.449901238883491,GB
+res-GVFZ0SMQ,Cloud CDN,asia-southeast1,7.639951113245588,GB
+res-26V8MDKP,Cloud Storage,asia-southeast1,1.4894309347072774,Requests
+res-ZGMEQDGM,Cloud Dataproc,asia-northeast1,5.3198340901372,Requests
+res-G897SS0M,Compute Engine,northamerica-northeast1,2.290341237709659,Hours
+res-SLNI45BI,Cloud Endpoints,australia-southeast1,2.6893455864339093,GB
+res-K1E7YCCI,Pub/Sub,australia-southeast1,3.0586421072323287,GB
+res-PYSNFSN2,Cloud Dataproc,australia-southeast1,5.390015670810236,GB
+res-VIN5D25W,Cloud Memorystore,northamerica-northeast1,8.741635314052672,GB
+res-7XJ95SED,Cloud Storage,australia-southeast1,6.71959542303197,Requests
+res-86BKSPWE,Pub/Sub,europe-west3,2.810335954337775,GB
+res-9QO2FLXN,Cloud Data Fusion,europe-west1,7.189262633499633,Requests
+res-RTW0L80S,Cloud Storage,us-west1,1.4599495562256781,GB
+res-W3LTP3WP,Cloud Dataproc,asia-northeast1,9.210330894913536,Requests
+res-YQQ8HHB8,Cloud Load Balancing,us-central1,1.579386831132484,GB
+res-IZW2W4XT,Cloud VPN,us-central1,2.847589767619228,Requests
+res-3F8DKCVT,Cloud Build,southamerica-east1,6.259682897559451,GB
+res-1LJV1O1D,Compute Engine,southamerica-east1,7.794320862961225,Hours
+res-2UBLDDOC,Cloud Endpoints,australia-southeast1,6.520073915048635,GB
+res-IKZR0V6S,Cloud Build,asia-east1,2.939545524487503,GB
+res-0GZ8OVBM,Kubernetes Engine,asia-east1,3.3316498405729833,Hours
+res-JIIFFF2O,Cloud Build,asia-east1,4.030259832455482,GB
+res-1C1MLL0U,Firestore,asia-northeast1,7.366654422732319,Requests
+res-MF4NDR22,Cloud SQL,us-central1,3.5902894971861734,GB
+res-4ZQSMUOB,Cloud VPC,northamerica-northeast1,0.9990681372194338,Requests
+res-100J1BTT,Cloud Build,europe-west1,5.709235748859077,GB
+res-RJ0E47ZX,Cloud VPC,asia-southeast1,8.270595068755616,Requests
+res-YXBRWF8R,Compute Engine,southamerica-east1,2.896400073832667,Hours
+res-ATPOHCEH,Kubernetes Engine,northamerica-northeast1,2.619318254009365,Hours
+res-XVWM45WT,Firestore,southamerica-east1,7.309642937049891,GB
+res-4ZQ18WTF,BigQuery,europe-west3,7.599419060443057,GB
+res-S5U6W344,Dataflow,northamerica-northeast1,8.242395526402811,Hours
+res-VA3KJDZY,Cloud Endpoints,us-east1,1.0986297206251108,GB
+res-Z35RBDV4,Cloud Endpoints,asia-east1,7.580112030252839,Requests
+res-3VGZRWN0,Cloud Dataproc,asia-southeast1,1.76731406342607,GB
+res-MRQ0A8DI,Cloud Dataproc,northamerica-northeast1,3.4907974511900948,Requests
+res-DXKGGUD7,Cloud SQL,asia-east1,7.6696145039515145,GB
+res-F6974M69,Cloud Interconnect,us-west1,8.647283115196258,GB
+res-6NNXDHTY,Compute Engine,us-central1,6.011793724748256,Hours
+res-RUL6UJ2I,Cloud NAT,asia-southeast1,8.90040577144173,Requests
+res-7FJ5OXXK,Cloud Functions,asia-southeast1,8.538064442683316,Hours
+res-5LLLKIJS,BigQuery,northamerica-northeast1,5.9604778607939135,Requests
+res-ZUP1NWYK,AI Platform,us-west1,8.001882132839697,Hours
+res-Z3DIR5XZ,Cloud Storage,australia-southeast1,6.539630284565197,Requests
+res-G35CH69Y,Container Registry,northamerica-northeast1,1.8900395820519666,GB
+res-UIJBQHY2,Cloud VPN,europe-west3,4.502499895464347,Requests
+res-BGUFYUQ7,Cloud Dataproc,us-west1,2.0236673625409627,GB
+res-YVDZ7Y3W,Cloud CDN,australia-southeast1,7.4004086075254705,Requests
+res-7WRJI2RL,Cloud VPN,europe-west1,8.933521627700193,GB
+res-MHVWXAQE,Cloud VPN,asia-east1,5.5679923713605985,Requests
+res-6SG95JJU,Cloud NAT,australia-southeast1,8.880014377061324,GB
+res-4PF8L5PT,Cloud Armor,us-west1,4.835166461706592,Requests
+res-0GMDP20S,Compute Engine,us-central1,2.719776483823511,Hours
+res-URVB26BJ,Firestore,australia-southeast1,6.101327635865819,Requests
+res-9K7LR2E5,Cloud Endpoints,asia-northeast1,6.370372973843361,Requests
+res-EEVOKLZA,Cloud VPC,europe-west1,1.979907215623744,GB
+res-P3JCTDOS,AI Platform,europe-west1,8.058130164964926,Hours
+res-EBCDGE0Z,Cloud Dataproc,asia-northeast1,5.581157292830078,Requests
+res-S8V5CKIR,Cloud Dataproc,asia-east1,4.751576586040708,GB
+res-L9JQCL5H,Dataflow,southamerica-east1,7.935323383084577,Hours
+res-U8V4KCX7,Cloud Armor,australia-southeast1,7.100159750191964,Requests
+res-W85DRFX6,Cloud CDN,us-central1,8.920985788003154,GB
+res-G0M36ARR,Cloud CDN,us-east1,6.130436228872661,GB
+res-ZL3PAL15,Cloud Endpoints,us-central1,2.349671630538089,GB
+res-LQKRRLX7,Cloud Memorystore,europe-west3,3.3194631129226058,GB
+res-UATET0ZG,BigQuery,europe-west1,2.3990825171848993,Requests
+res-H0FLX264,Cloud NAT,asia-southeast1,6.380571950580814,GB
+res-6IVQ41GN,Cloud Memorystore,europe-north1,9.27974223422649,GB
+res-3KCNHXTD,Cloud Armor,europe-west1,6.959445334819874,GB
+res-K495NBU3,Cloud CDN,northamerica-northeast1,2.509134956052982,GB
+res-OTHYLWH2,Cloud VPC,southamerica-east1,3.3837013541033087,GB
+res-6801EISE,Pub/Sub,southamerica-east1,1.3351190989312738,GB
+res-M9S9G8PA,Cloud VPC,us-central1,6.229812428017801,Requests
+res-9R1D3HRY,Cloud Build,us-east1,4.5404693648002485,GB
+res-CRE9O9RH,Pub/Sub,us-central1,9.69037508122846,GB
+res-T0OGQ1VW,BigQuery,northamerica-northeast1,4.890095469260859,Requests
+res-U0XU6E1T,Cloud Dataproc,asia-east1,4.230108128288809,Requests
+res-IY6FLR1C,Dataflow,us-west1,3.1761898426647392,Hours
+res-FKAJATB6,Dataflow,northamerica-northeast1,1.8649405605700502,Hours
+res-NWYU1CZI,BigQuery,europe-west1,2.298713218513853,Requests
+res-92H4UOES,Cloud CDN,europe-north1,7.290148664690054,Requests
+res-7MPLP0WF,Cloud Run,us-central1,1.892021474443735,Hours
+res-MJRPXFOX,Cloud SQL,asia-northeast1,8.349526580141525,GB
+res-MD82YFPZ,Kubernetes Engine,asia-east1,7.863620525967529,Hours
+res-BTTU0WCG,Firestore,asia-east1,2.0516857319912236,Requests
+res-7LLUZT3G,Cloud Endpoints,europe-north1,8.340073762159259,GB
+res-P8SSCHN9,Container Registry,asia-east1,2.9639999000096418,GB
+res-OPE31JB2,Kubernetes Engine,europe-north1,9.929152774637135,Hours
+res-D2NUI8OM,Cloud Spanner,asia-northeast1,7.030296360163059,GB
+res-FUUMP7RH,Firestore,europe-west1,2.0489317924600745,GB
+res-2H6QN7WR,Cloud VPN,europe-north1,4.122520568499301,Requests
+res-C3AMONZ6,Cloud VPN,europe-west1,8.37017905199204,Requests
+res-A7Y0GW1C,Cloud Functions,europe-west1,6.125431332456328,Hours
+res-IU418MQO,Cloud SQL,australia-southeast1,5.989808280909948,Requests
+res-X1YXF17C,Cloud Functions,southamerica-east1,1.3563109416692294,Hours
+res-ZZQL1YQ2,Cloud Run,australia-southeast1,8.957654723127035,Hours
+res-WIQEH8YU,Cloud SQL,us-east1,2.6208402553106205,Requests
+res-OYKGBR4C,Compute Engine,europe-west3,1.7142857142857142,Hours
+res-8ZPK23NO,Kubernetes Engine,us-west1,7.780482754783446,Hours
+res-UM51L7IM,Cloud Build,us-east1,2.799615967777811,GB
+res-3E70ZYHQ,Cloud Armor,us-west1,4.080619800018877,GB
+res-6SP2IRJE,Container Registry,us-west1,8.819658554725928,Requests
+res-GLWSU5H0,Cloud Memorystore,southamerica-east1,7.1196683703264,Requests
+res-RF559IVM,Cloud Spanner,us-west1,2.7398011491312966,Requests
+res-ZRWDCB3G,Pub/Sub,us-east1,1.5002664266240382,Requests
+res-HD39T851,Firestore,europe-west1,4.093085449410253,Requests
+res-5KDNGDZZ,Cloud Interconnect,europe-north1,3.6487969806616505,GB
+res-5RZ6TIFT,Kubernetes Engine,asia-northeast1,6.658624849215922,Hours
+res-4TBQH6B1,BigQuery,asia-northeast1,2.430572745308141,Requests
+res-RNNS13FP,Compute Engine,australia-southeast1,3.984821894725885,Hours
+res-7GZ4LH6T,Cloud Run,us-central1,8.236331423339138,Hours
+res-UPQDPFWM,Container Registry,europe-north1,3.1503943520889313,Requests
+res-65KB06P4,Dataflow,asia-east1,8.516436722875149,Hours
+res-PNEPCKHW,Cloud NAT,us-east1,6.059866430444095,GB
+res-UWUK1WBC,Cloud Interconnect,us-west1,6.320310933026429,Requests
+res-LOIOQXNF,Cloud Interconnect,asia-southeast1,5.710161181225627,GB
+res-RDEPCFLV,Cloud Functions,us-west1,4.554140127388536,Hours
+res-6XJ1JNZ2,BigQuery,asia-northeast1,7.053988354583297,Requests
+res-LBZMB3VM,Cloud Endpoints,asia-east1,5.991400686894468,GB
+res-O49NSWHT,Cloud Memorystore,southamerica-east1,7.670606700400965,GB
+res-20FMK4XS,Cloud CDN,northamerica-northeast1,1.3602375066387995,GB
+res-17K5MA2I,Cloud Armor,asia-northeast1,5.2703168448785185,GB
+res-GDQLCMX8,Cloud Data Fusion,europe-west1,5.5397227984339885,Requests
+res-NKCZLRJU,Cloud SQL,asia-east1,4.180471143407626,GB
+res-Q1HJ9CE1,Cloud SQL,asia-northeast1,7.559654578970979,GB
+res-6LM9YMD7,Cloud NAT,southamerica-east1,3.2099695781968336,Requests
+res-12TS2RYR,Cloud Run,us-central1,6.101083032490975,Hours
+res-O8PDL53S,Compute Engine,europe-west1,3.838420193626974,Hours
+res-3KX732X1,Cloud VPN,us-east1,5.050234892608817,GB
+res-JVCW6WXY,BigQuery,europe-west1,6.772159700193079,Requests
+res-SXWYPIJP,Cloud Storage,asia-northeast1,8.420443296654277,Requests
+res-2QQ6HOHO,BigQuery,northamerica-northeast1,2.210036927942927,GB
+res-PAFNOK2A,Cloud Dataproc,asia-northeast1,7.0509488754395955,Requests
+res-D79LIUCM,Cloud Endpoints,australia-southeast1,6.070570410812597,Requests
+res-O7TJPBX0,Cloud NAT,us-central1,4.559191196411595,GB
+res-WGSVDFWN,Cloud VPN,europe-west3,4.610411965237185,Requests
+res-4DO2MP7J,Cloud Load Balancing,southamerica-east1,9.465800960117779,GB
+res-E1TEQ68A,Cloud Build,europe-west3,4.908827593726372,Requests
+res-9EXDL0LJ,Dataflow,us-east1,8.170782606391318,Hours
+res-9I0KF8ZE,Cloud Interconnect,asia-east1,3.587528763191749,Requests
+res-1P8GV0VG,Container Registry,us-west1,8.5010654173689,GB
+res-C6M2YMQC,Pub/Sub,northamerica-northeast1,2.4607062091368506,Requests
+res-Y540QPHT,Pub/Sub,southamerica-east1,2.7795734867112882,GB
+res-74241U61,Kubernetes Engine,australia-southeast1,4.582291145572786,Hours
+res-6F43M9Y6,Cloud Armor,asia-east1,3.1801658893128706,Requests
+res-VWM05I69,Cloud Load Balancing,southamerica-east1,7.47026139368298,GB
+res-G5VJ1M4Z,Dataflow,us-east1,5.157347655942332,Hours
+res-HS2X631B,Kubernetes Engine,europe-north1,7.991153704386288,Hours
+res-LYGNJ32Z,Cloud Run,europe-north1,6.159694015883587,Hours
+res-Z56ZPSDU,Compute Engine,us-east1,2.4504463084864465,Hours
+res-C6R5KLBL,Cloud NAT,europe-north1,5.161090860131945,Requests
+res-5GDKWNDY,Cloud Endpoints,northamerica-northeast1,5.999361982523815,GB
+res-T3Y6SA4H,Cloud Build,asia-southeast1,7.508286529263966,GB
+res-1HP4FD4P,Firestore,australia-southeast1,1.8701088403345076,Requests
+res-GZ7OSG7F,Cloud Interconnect,europe-north1,9.568862281397566,Requests
+res-JVCSJXZW,Firestore,europe-west1,6.851386527110706,GB
+res-3KHNOERC,Cloud Interconnect,southamerica-east1,2.750749953866088,GB
+res-82O1CU5O,Kubernetes Engine,asia-east1,6.583278472679394,Hours
+res-FKBX47G9,Cloud Run,europe-north1,4.709982808562748,Hours
+res-VN7DLO1M,Cloud Interconnect,asia-southeast1,3.999684609849935,Requests
+res-DN37URKZ,Cloud NAT,asia-northeast1,2.980393629807692,Requests
+res-4E62CARB,Cloud Storage,europe-west3,6.839739990338397,Requests
+res-5GP5VC4H,Cloud SQL,us-central1,9.583234643211597,GB
+res-NSTICBTG,Pub/Sub,northamerica-northeast1,4.509092467672529,Requests
+res-0WGR132X,Cloud Memorystore,us-east1,9.820456075458726,Requests
+res-1ET43TWO,Cloud NAT,europe-west1,1.3992626021937178,Requests
+res-J3K0S8WA,Cloud VPC,asia-east1,1.469889871328102,Requests
+res-ZNB547LC,Cloud Memorystore,us-east1,3.081411142982037,Requests
+res-TJ8PJWH3,Cloud CDN,southamerica-east1,2.35998506201595,Requests
+res-X8Z2TTPB,Cloud Build,asia-southeast1,8.630498776100026,GB
+res-ID3TQL0D,Cloud NAT,asia-southeast1,6.480525438972764,Requests
+res-VQUTFC77,Cloud Functions,europe-north1,7.379675556793604,Hours
+res-3KUVBA4U,Kubernetes Engine,europe-north1,4.370860927152318,Hours
+res-8TQHCUBR,Firestore,europe-west3,4.357095786331744,GB
+res-G1UKX19E,Cloud CDN,southamerica-east1,7.73933636878439,GB
+res-5Z4G3E2Q,BigQuery,asia-east1,9.1814321099886,Requests
+res-389SKH1S,AI Platform,asia-east1,8.438622430645072,Hours
+res-PMFSLBBH,Cloud Run,northamerica-northeast1,4.31214216691548,Hours
+res-PUPHN3NU,Cloud CDN,europe-north1,1.3794358898690045,Requests
+res-EYL1TUPP,Cloud Armor,europe-west1,9.610318029255266,GB
+res-J19CN3NN,Cloud Functions,southamerica-east1,7.254279975293539,Hours
+res-YJD6C3D4,Kubernetes Engine,northamerica-northeast1,4.799105560170558,Hours
+res-CUF8T9GJ,Compute Engine,us-central1,2.5546103497261567,Hours
+res-ZYJ0EG74,Cloud Data Fusion,us-east1,5.3800366536957425,Requests
+res-OGSC78DB,Cloud CDN,asia-east1,7.840250455449032,GB
+res-VE7R48S7,Cloud VPN,asia-northeast1,9.8097690733451,Requests
+res-LOLZV3LI,AI Platform,northamerica-northeast1,8.858465476234073,Hours
+res-5X6K6WLT,Cloud VPC,asia-east1,4.919807808518917,Requests
+res-0CUDY9AM,Compute Engine,europe-west3,8.640828577442873,Hours
+res-AQ4RAS3L,Cloud Dataproc,us-west1,6.444741430189882,Requests
+res-646U2LFY,Cloud Endpoints,asia-northeast1,7.930035406783274,Requests
+res-AL8CY2G4,Cloud Endpoints,southamerica-east1,1.4362432871237667,Requests
+res-I1EQ5CLU,Cloud Build,northamerica-northeast1,3.460505343092083,Requests
+res-RX9UX2JI,Cloud Functions,asia-east1,2.233176123649927,Hours
+res-XZR73CZX,Pub/Sub,us-central1,3.680472528060815,Requests
+res-0TOZI6GW,Cloud Data Fusion,southamerica-east1,8.758937096811756,GB
+res-73GJ8ZUQ,Cloud Functions,australia-southeast1,8.257362375095303,Hours
+res-AEERPNRU,Cloud Storage,asia-southeast1,5.234576277134259,Requests
+res-04VZR9YX,Cloud Data Fusion,asia-southeast1,6.450043158632595,Requests
+res-XCM67VGG,Cloud NAT,asia-east1,6.329690065866547,GB
+res-MHUZ0UCB,Cloud NAT,southamerica-east1,5.580259390264443,GB
+res-6DI4L9KW,Cloud Run,asia-southeast1,2.799223215557683,Hours
+res-1OTG2ED8,Dataflow,us-central1,3.0433687657541886,Hours
+res-YC6UWXKN,AI Platform,asia-southeast1,6.815561959654178,Hours
+res-EZZPDSGT,Compute Engine,asia-southeast1,9.822660098522167,Hours
+res-1RO85N0I,Compute Engine,southamerica-east1,4.516605166051661,Hours
+res-B0V0BXYX,Cloud Dataproc,us-east1,1.9029105202967793,GB
+res-Q1Z642YW,Cloud Interconnect,us-east1,6.139770003595487,GB
+res-7I5BNPH4,Kubernetes Engine,australia-southeast1,5.130198212203653,Hours
+res-8OS99PYD,Cloud Spanner,southamerica-east1,4.76067622300959,GB
+res-8BZBGC0U,Cloud Dataproc,europe-west3,3.7698416901884544,GB
+res-0PKXQAXF,Cloud Endpoints,us-east1,6.1101860444858405,GB
+res-16BUMNBK,Cloud Memorystore,europe-west1,9.39884973451009,GB
+res-MF8DX3V6,Cloud Armor,us-central1,7.74049071578393,GB
+res-H0DVICQY,Cloud Memorystore,southamerica-east1,5.039360194505099,GB
+res-MMDE8EPH,Cloud Memorystore,asia-southeast1,3.6506879433886006,Requests
+res-4S2BRMYT,Cloud Build,australia-southeast1,4.789176747695708,GB
+res-XQL2AHQF,Cloud Spanner,australia-southeast1,4.179501865296203,Requests
+res-RQBGWF4Z,Firestore,australia-southeast1,8.819896309513444,Requests
+res-6RW65FE5,Kubernetes Engine,asia-southeast1,4.726126196093511,Hours
+res-BCMWHPZX,Cloud Endpoints,asia-east1,9.76984358204157,GB
+res-O31OVWGU,Cloud Spanner,us-central1,5.700203104931708,Requests
+res-E7UTIGZQ,BigQuery,southamerica-east1,6.499475812824,Requests
+res-09E1SUAC,Cloud VPN,europe-west3,8.480271849034715,Requests
+res-7DE9JX1O,Cloud VPN,northamerica-northeast1,9.450261624374196,GB
+res-KMJ0ZWLU,Cloud NAT,europe-west3,9.249486173198843,GB
+res-7YHGGLUF,Cloud Memorystore,europe-north1,8.040511256848134,GB
+res-AVL32DIT,AI Platform,asia-southeast1,5.239392067299256,Hours
+res-NDDYJYFK,Cloud Spanner,australia-southeast1,2.0499526729323647,GB
+res-VUQ7XBR2,AI Platform,europe-north1,3.2999008088639217,Hours
+res-58DCP6N2,Cloud Build,europe-west1,5.610829458330326,GB
+res-OZI3Q9ZQ,Cloud NAT,us-east1,4.110364181880904,GB
+res-BTHVTPVM,Cloud Memorystore,us-east1,6.5005701246083305,Requests
+res-C5CZKKHQ,Cloud Armor,asia-east1,5.869183320877442,Requests
+res-VF6FXCMT,Firestore,us-central1,1.3282480408341397,Requests
+res-72P7USQ6,Cloud SQL,europe-north1,8.390381193651907,Requests
+res-PTRRMRUK,Cloud Interconnect,europe-north1,6.550301738546403,GB
+res-IJNXZ1NF,Container Registry,europe-north1,8.230393619133565,Requests
+res-8F9Q0YB6,Cloud VPC,us-east1,1.8504767490256915,GB
+res-ZT4WVZWK,Cloud Run,southamerica-east1,1.8278427205100958,Hours
+res-KSQS8ZME,Cloud Spanner,southamerica-east1,7.231051216120162,Requests
+res-LYT5L04L,Cloud Dataproc,northamerica-northeast1,3.5301045713249604,Requests
+res-Z20WG5ZX,Container Registry,europe-north1,7.300363826960562,Requests
+res-S0A3I6KB,Cloud CDN,us-central1,5.249142213345624,Requests
+res-EJM2VMLK,Cloud Spanner,europe-west1,2.5035903761985936,GB
+res-1N1PQBTG,Dataflow,europe-west1,4.3684577808792735,Hours
+res-9DDBUWHQ,Kubernetes Engine,asia-southeast1,4.235294117647059,Hours
+res-KC83Q99Y,Cloud Run,europe-west1,7.624581551253509,Hours
+res-YD1IOCX0,Cloud Build,southamerica-east1,9.821048768385458,Requests
+res-US4RKQ3B,Cloud SQL,us-east1,2.690879561571501,Requests
+res-45UOBT4K,Container Registry,europe-west3,6.520112010736358,GB
+res-R6V1BSDX,AI Platform,australia-southeast1,2.3796434405343594,Hours
+res-539OP86H,Cloud VPN,southamerica-east1,5.119464496049118,GB
+res-R6V5BB2L,Cloud Load Balancing,northamerica-northeast1,8.36007846452729,Requests
+res-2RV15ZP7,Cloud Build,europe-west1,6.3996474825836,Requests
+res-XK8ZUWJA,Firestore,europe-west1,8.699448448571706,GB
+res-ZYERG9LE,Cloud Memorystore,asia-east1,9.67948415716356,GB
+res-0JHYJ1B4,Container Registry,us-east1,6.719994359128823,Requests
+res-2JRVPSWP,Cloud Functions,us-central1,4.989120582603904,Hours
+res-AP3286AB,Cloud VPC,europe-west3,2.2404244436001126,GB
+res-9DNO9QPT,Cloud SQL,us-central1,7.479006173734754,Requests
+res-J4TRG8XL,Cloud Functions,asia-east1,4.437968039641189,Hours
+res-S6ZTAF66,Cloud Functions,europe-west3,8.088765757690787,Hours
+res-FOA4IPAX,Cloud Spanner,asia-southeast1,6.570992406380538,GB
+res-3C0U1R2L,Cloud VPN,europe-north1,6.109716621443436,Requests
+res-TN5WOFB9,Pub/Sub,europe-west1,2.509040310233557,Requests
+res-WVOZ77BZ,Cloud VPN,asia-east1,5.2692864115924305,GB
+res-C2XCQI33,Container Registry,us-east1,9.030263419391453,Requests
+res-2477FO6T,Cloud Data Fusion,us-west1,7.715480595812017,GB
+res-ORDNJ24E,Kubernetes Engine,australia-southeast1,6.026553718575432,Hours
+res-FRZUHUVP,Dataflow,europe-west1,3.069116024299902,Hours
+res-UROCE2L7,Cloud VPC,europe-west1,7.380128798276066,Requests
+res-LR7KJKOA,Cloud SQL,europe-west1,7.350116707934214,GB
+res-UGEUXAAR,Kubernetes Engine,us-central1,4.6338584743132145,Hours
+res-W8GT53T9,Cloud NAT,us-west1,4.900239295018907,Requests
+res-ALXOYSRK,Cloud Data Fusion,southamerica-east1,7.197014076020553,Requests
+res-BZNFRDX2,Cloud VPC,europe-north1,1.3800238793885315,Requests
+res-6C3V0R66,Cloud Storage,asia-northeast1,9.189350288098549,GB
+res-UOI35WIO,Cloud CDN,europe-west3,8.790539752814196,Requests
+res-7SK0IW04,Cloud Storage,europe-west3,3.7885929557072573,GB
+res-FHUOQ7BP,Cloud Armor,europe-west3,1.3100667815601457,GB
+res-2H5XPJCL,Pub/Sub,southamerica-east1,2.170682340757949,Requests
+res-2XJ967QZ,Cloud Armor,us-central1,5.539708407535782,Requests
+res-4QU0YIQZ,Cloud VPC,europe-west3,6.450754936812374,GB
+res-X5BTK7T1,Cloud Data Fusion,asia-southeast1,6.779060195679126,Requests
+res-ILRQ5BOR,Cloud Storage,northamerica-northeast1,7.18978983131437,GB
+res-LZN5MXKZ,Pub/Sub,asia-east1,2.1996437484197147,GB
+res-GIS6VY8D,Cloud Build,southamerica-east1,3.9676793867719633,Requests
+res-9PQAWL9B,Cloud Build,europe-west3,8.17028971139891,GB
+res-A4ULLZJW,Cloud Storage,us-west1,5.291336582801922,GB
+res-NMOO691Q,Cloud NAT,northamerica-northeast1,4.249851023193204,GB
+res-JIHT0WWH,Cloud VPN,southamerica-east1,8.169777532060142,Requests
+res-AFUYJB0H,Cloud Build,europe-west3,9.058948565739657,Requests
+res-JMGZF3QU,Cloud Endpoints,europe-north1,8.649664874856333,Requests
+res-244K42M1,Pub/Sub,asia-southeast1,7.810318121999153,Requests
+res-FSPGUZ6S,Cloud Run,asia-east1,3.484155883552256,Hours
+res-NJ8FT0KB,Firestore,asia-southeast1,5.991217915028195,GB
+res-P8YZ4FWM,Cloud Endpoints,northamerica-northeast1,7.809716749881692,GB
+res-1GXD61J7,Cloud Data Fusion,southamerica-east1,7.859207721655335,GB
+res-2QG7Y510,Cloud Run,us-central1,7.283118374236611,Hours
+res-LN6R2D91,Kubernetes Engine,asia-east1,8.294372656019238,Hours
+res-5YTFENT5,Cloud Build,southamerica-east1,8.180319893422723,Requests
+res-G5MKIZMW,Cloud Run,asia-east1,1.8615209988649262,Hours
+res-602AFQM4,Kubernetes Engine,australia-southeast1,6.754155730533683,Hours
+res-AHNBC1V6,Cloud Endpoints,europe-north1,2.0295955677131214,GB
+res-L5LC38CL,AI Platform,us-central1,1.7019064446555499,Hours
+res-ZOOSV7U0,Cloud Armor,europe-west1,3.0298336485154667,GB
+res-1J735M7J,Cloud Run,europe-west3,3.1491723581396265,Hours
+res-RRTQYB1W,Cloud Memorystore,us-central1,3.0712612735318703,Requests
+res-FGBS0WGH,Cloud Build,northamerica-northeast1,6.110395572120141,GB
+res-PWICWFVI,Cloud Storage,europe-west3,9.150276106170992,GB
+res-7YK3TQE4,Kubernetes Engine,asia-east1,3.09660344067049,Hours
+res-J0V30FRI,Cloud Interconnect,us-east1,5.269471163827917,Requests
+res-V73RDKOP,Cloud Endpoints,europe-west3,8.978015323752963,GB
+res-PU0JBV9Y,Firestore,us-west1,3.1599001355847296,Requests
+res-1KB82DYG,Pub/Sub,australia-southeast1,7.469046862226925,GB
+res-X2N9B19G,Container Registry,asia-east1,9.769558795612497,GB
+res-20XGKVRF,Cloud Endpoints,australia-southeast1,6.769980099611887,Requests
+res-RMU6UPAA,Dataflow,europe-west3,4.790484263598945,Hours
+res-D9YP5JBF,Cloud Storage,us-east1,9.329204263972896,GB
+res-Q001KRCJ,AI Platform,us-east1,1.828125,Hours
+res-88PVHM3A,Cloud VPN,us-east1,6.339991046026313,Requests
+res-G6T28FP4,Dataflow,northamerica-northeast1,8.39953073696048,Hours
+res-SV1O8NCR,Cloud CDN,europe-west1,9.89030122007538,GB
+res-2JNCMS7N,Cloud Interconnect,us-central1,6.039923079006527,GB
+res-V74BYSS7,Cloud Storage,europe-west3,3.888587726539111,GB
+res-7HN7RZ4O,Firestore,europe-north1,7.570431198955163,GB
+res-GS1KK7AZ,Pub/Sub,europe-north1,2.639297134870698,GB
+res-D6S0XWDH,Cloud Run,europe-north1,9.92970123022847,Hours
+res-T0HRH0Q7,Cloud Build,us-east1,5.259603953275247,GB
+res-S76CVVV0,Cloud Storage,australia-southeast1,2.4900662251655628,Requests
+res-XID13Z75,Cloud Data Fusion,europe-west1,2.961102374565917,GB
+res-IAQOWG44,Cloud Storage,europe-west3,1.9799524002041262,GB
+res-LWCETABL,Cloud Data Fusion,southamerica-east1,8.880660752623807,GB
+res-AVUOMRX1,Cloud SQL,us-east1,6.9396614334831535,GB
+res-J8G7NJAD,Cloud Storage,northamerica-northeast1,6.249259099627032,Requests
+res-VDWB23OS,Kubernetes Engine,northamerica-northeast1,9.715222539316292,Hours
+res-FJK6RBWJ,Cloud SQL,us-east1,2.2027715610669274,Requests
+res-89Y5XH07,AI Platform,europe-north1,2.9824902465324024,Hours
+res-51S0QIGR,Firestore,australia-southeast1,9.469719969281092,Requests
+res-RQ2DAE5D,Cloud Run,asia-southeast1,7.861703741020487,Hours
+res-MUPY9G3R,Cloud VPC,asia-northeast1,6.630020386772785,GB
+res-12ONWGY0,Cloud Armor,northamerica-northeast1,3.985465847025755,Requests
+res-TIDGZD5D,Cloud Memorystore,southamerica-east1,8.93584973295855,Requests
+res-OQIQBRJ4,Cloud SQL,europe-west3,4.870662243132474,Requests
+res-TOWIZPQ6,Cloud Interconnect,asia-east1,3.0792376276445217,Requests
+res-HL2D36SZ,Cloud Build,europe-north1,3.645025659062205,Requests
+res-HXSZTC02,Cloud Run,northamerica-northeast1,4.007529640197215,Hours
+res-XVQ1M91N,Cloud VPC,northamerica-northeast1,5.759703622107902,Requests
+res-79FPROWE,Cloud Data Fusion,europe-north1,9.73781004285099,Requests
+res-723DJQ6D,Cloud Data Fusion,asia-northeast1,8.989626200939293,Requests
+res-UUZ2KMR0,Cloud VPN,us-east1,3.0497688737625275,Requests
+res-2YI0KXQ4,Cloud Storage,southamerica-east1,9.1600794225879,Requests
+res-BIZLO9XV,Cloud Load Balancing,europe-west3,6.919507554151552,Requests
+res-3O5Q6SPM,Cloud Spanner,australia-southeast1,9.649687748774976,GB
+res-LF2TM5UY,Cloud Endpoints,us-west1,6.619575523003108,Requests
+res-N1V5L3PF,Cloud VPN,northamerica-northeast1,4.279497315147107,GB
+res-K27AH0K9,Cloud CDN,europe-north1,8.831285603456054,Requests
+res-FFU623P2,Cloud Interconnect,europe-west1,5.680533170341314,GB
+res-XWQV2S7H,Cloud Functions,asia-northeast1,8.843508289128096,Hours
+res-9H929X64,Cloud Functions,asia-east1,5.246788370520622,Hours
+res-0OKK21UC,Cloud CDN,us-central1,2.6107980497602283,GB
+res-CL1J2OYA,Dataflow,europe-north1,4.1931034482758625,Hours
+res-X4MU63JA,Firestore,asia-northeast1,4.098310878221867,GB
+res-SEIJTZ7P,Compute Engine,asia-east1,5.415384615384616,Hours
+res-0JDXNFWD,Dataflow,europe-west1,2.007555857408488,Hours
+res-DFXDPR49,Cloud Interconnect,europe-west3,3.6998161690085305,Requests
+res-39CXL3S6,Pub/Sub,asia-east1,2.6904598490048044,GB
+res-I8QITTRF,Firestore,us-central1,3.42730743999058,GB
+res-7G3IAMPQ,Cloud Interconnect,asia-east1,3.377566463363147,GB
+res-MSQ1NK26,Compute Engine,southamerica-east1,8.82591093117409,Hours
+res-3R9TGT07,Cloud Endpoints,northamerica-northeast1,9.015433611967634,Requests
+res-SQ9YX98C,Cloud CDN,europe-west3,6.560238702433256,Requests
+res-2W7UN71I,Cloud Endpoints,asia-northeast1,4.181378318294756,Requests
+res-P3ZI6VO8,Dataflow,asia-southeast1,8.942005145467807,Hours
+res-LDEFKZID,Cloud Armor,us-central1,4.148888949280285,GB
+res-88OPB1KK,Pub/Sub,asia-east1,3.760059363411814,Requests
+res-GN2VQM09,Cloud Functions,us-west1,6.695232994108196,Hours
+res-AJJX91AK,Cloud Spanner,europe-north1,9.140240212208925,Requests
+res-7DBWLHZC,Cloud Spanner,europe-north1,3.0602783573250703,GB
+res-3B55JMP3,Pub/Sub,northamerica-northeast1,5.880370513470097,GB
+res-ESKAT58I,Container Registry,us-central1,4.320529719293474,GB
+res-BNWFJDUX,Dataflow,europe-west3,9.993419929819161,Hours
+res-Y2LPJK5N,Cloud VPN,northamerica-northeast1,2.9602309950743697,Requests
+res-UCRJNM18,AI Platform,europe-west1,6.124445810854665,Hours
+res-ZGO426P7,BigQuery,europe-west1,2.973321067157314,GB
+res-RJHBOG4O,Cloud Build,asia-east1,6.3290327989727295,Requests
+res-BJRQUXE2,Firestore,europe-west3,8.880340882940912,Requests
+res-B56DIFV0,Cloud Load Balancing,asia-southeast1,7.612842801833224,GB
+res-0ICXG4ZW,Cloud Dataproc,southamerica-east1,3.5405198817295322,GB
+res-BI34UWGA,Cloud CDN,northamerica-northeast1,9.74049232650203,GB
+res-TUPZVVKE,Cloud Memorystore,us-east1,1.0401486876247337,GB
+res-GEV1Y8HI,Cloud Storage,us-central1,9.092290736491492,GB
+res-PAL051U9,Compute Engine,asia-east1,6.733390032931307,Hours
+res-8J3C2M2T,Cloud VPN,us-east1,2.0391706775523475,Requests
+res-WSPS7X5M,Cloud Endpoints,southamerica-east1,8.380066004089342,GB
+res-0IY5CRHC,Cloud Endpoints,us-central1,7.928899057931316,Requests
+res-VYZLUG57,Firestore,asia-southeast1,4.180612185766245,Requests
+res-OORW7Y1Q,Compute Engine,europe-north1,2.9058643206928236,Hours
+res-A5ZSG12K,Kubernetes Engine,northamerica-northeast1,2.0228136882129277,Hours
+res-MAVKE4GL,Cloud Interconnect,us-west1,7.5402667968901635,Requests
+res-0YFKNFF9,BigQuery,europe-north1,8.431221444069818,GB
+res-9MSA5DVB,Cloud Memorystore,europe-west1,2.81886549064594,Requests
+res-0NU1STIM,Cloud SQL,northamerica-northeast1,2.6098695555448175,Requests
+res-QGS9F0Q3,Cloud NAT,us-west1,5.320551647980353,GB
+res-55NYF6H9,Firestore,europe-west3,7.831269368672134,GB
+res-THH37V0A,Firestore,asia-east1,5.318859737522373,GB
+res-TFPMPEIG,Container Registry,us-central1,6.080257040808286,Requests
+res-6N22OLZ8,Cloud Spanner,asia-northeast1,6.240178207879983,Requests
+res-U03PSDGO,Kubernetes Engine,us-central1,6.303169775243348,Hours
+res-C2BO9C9A,Cloud Build,asia-northeast1,3.058829352637698,GB
+res-GTVL3MN7,Cloud Interconnect,us-west1,6.636385311264694,GB
+res-OZF4OSTM,Cloud Functions,europe-west1,7.28795593479254,Hours
+res-8VF7SQNS,Cloud VPN,europe-west1,8.177653363400141,Requests
+res-TXE03SK4,BigQuery,southamerica-east1,7.829447414176757,GB
+res-IKCJY3HZ,Firestore,northamerica-northeast1,6.190211342506714,GB
+res-TIBV15AR,Cloud Build,asia-east1,7.138056052284121,GB
+res-5YAYM33B,Cloud Interconnect,us-east1,5.052135596178177,Requests
+res-TH1L34PP,Compute Engine,europe-north1,5.170233555358106,Hours
+res-TX87IQKK,Cloud Functions,europe-west3,1.884653053910346,Hours
+res-SGGDE383,Cloud CDN,asia-southeast1,2.167867862541411,GB
+res-GHLDEZ5Z,Cloud Memorystore,us-central1,6.729041452382427,GB
+res-UKLS5GOC,Cloud Memorystore,northamerica-northeast1,5.300617939660438,GB
+res-02OHKV13,BigQuery,asia-southeast1,4.500383907628201,GB
+res-9NKCFDV5,Cloud Dataproc,europe-north1,2.3778611949987303,Requests
+res-3L534J8F,Cloud NAT,europe-west1,8.450053022006458,GB
+res-8URTNW3D,Cloud Load Balancing,southamerica-east1,6.929853609518807,Requests
+res-JANIO4Q7,Cloud VPC,europe-north1,5.690376990360135,Requests
+res-D898I2VF,Cloud Spanner,europe-west3,9.278963586948509,Requests
+res-MHZNFQHE,Cloud VPC,asia-northeast1,2.1008039486174646,GB
+res-DH7HJH9O,Kubernetes Engine,northamerica-northeast1,8.129714105053973,Hours
+res-A1PJKUSI,Cloud Run,asia-northeast1,5.572760347421802,Hours
+res-B7JMXF5F,Dataflow,us-west1,5.886150227634143,Hours
+res-ETVN9GGT,Dataflow,asia-northeast1,1.5909591788564132,Hours
+res-AVLT0649,Cloud Run,asia-east1,3.703416149068323,Hours
+res-6LDJHEG0,Cloud Storage,australia-southeast1,4.560381403193907,Requests
+res-KMJQB3LC,Cloud Dataproc,us-central1,1.8502883643498425,Requests
+res-39V2TT63,Cloud Build,southamerica-east1,6.352947306610873,Requests
+res-JNJGGP0G,AI Platform,europe-north1,2.3017470088024647,Hours
+res-Q845DRSP,Cloud CDN,asia-southeast1,5.529371180662908,Requests
+res-VWLOQR77,Cloud Dataproc,asia-east1,4.200509335302361,Requests
+res-DVVN7T9Q,Cloud Run,northamerica-northeast1,6.044538706256628,Hours
+res-2YXBZC6D,Firestore,northamerica-northeast1,6.680265952007248,Requests
+res-0N5NMWZL,AI Platform,europe-west1,3.5258717287865067,Hours
+res-YGMO3Z8T,Cloud Run,europe-north1,1.5317853110979378,Hours
+res-8RTLG18B,Compute Engine,asia-east1,4.201540735730774,Hours
+res-G02OJ5GU,Cloud Spanner,australia-southeast1,6.811880936578054,GB
+res-0OBWMFY3,Cloud CDN,australia-southeast1,8.890338217980295,GB
+res-O6D0SC42,Cloud Build,europe-west1,4.768946838076707,Requests
+res-7G8BZR6E,Cloud Memorystore,asia-southeast1,1.3102280754762807,Requests
+res-AGO278CW,Compute Engine,asia-southeast1,7.797496815630693,Hours
+res-Q4HVSTFI,Cloud Spanner,northamerica-northeast1,9.889501860763605,Requests
+res-LDUWFQNE,Cloud Spanner,asia-southeast1,5.429396834555877,Requests
+res-C9KNE491,Cloud Spanner,asia-southeast1,4.890436750933549,Requests
+res-XQMIIKI9,Cloud Memorystore,europe-north1,3.610595561357749,GB
+res-60OEWXWF,Cloud Functions,us-west1,8.937737451887024,Hours
+res-DUKFU5I4,Cloud Spanner,us-west1,3.7510122764918346,Requests
+res-G1ZCLA7N,Cloud Storage,australia-southeast1,2.520739493934398,Requests
+res-XNWD3FA7,Cloud Spanner,asia-southeast1,9.43018908079507,GB
+res-CKK4HJG9,Dataflow,northamerica-northeast1,6.324819126253038,Hours
+res-D58ANTC0,Cloud Memorystore,asia-east1,5.717492876611532,GB
+res-W1QVUAUY,Compute Engine,europe-north1,2.050561797752809,Hours
+res-YECWTX82,Pub/Sub,europe-west3,6.859225867490331,GB
+res-5ON05WRC,Cloud Armor,australia-southeast1,2.1499927053818926,GB
+res-JEOTOEFV,BigQuery,australia-southeast1,1.6205414983991215,Requests
+res-B9MWAZE5,Cloud CDN,southamerica-east1,7.37972030042006,Requests
+res-5O2320IK,Cloud SQL,us-west1,8.18048539574901,Requests
+res-2J6KURCC,Pub/Sub,southamerica-east1,2.4705639399087924,Requests
+res-2E4RS9BK,Dataflow,asia-southeast1,9.257028607632876,Hours
+res-2B6KCTWB,Cloud CDN,europe-west3,6.946574526820995,Requests
+res-AKIHTJ34,Cloud Load Balancing,australia-southeast1,3.416864516038128,Requests
+res-DV9JRPGE,Cloud NAT,australia-southeast1,6.610326388455769,Requests
+res-366EBDKF,Cloud VPN,europe-west1,9.380874646803088,GB
+res-RILN0892,Cloud Memorystore,us-east1,6.930462758926327,Requests
+res-UGI64PSX,Cloud Run,us-east1,1.3326882349703186,Hours
+res-L7CEPN9U,Kubernetes Engine,asia-northeast1,2.7070997907988783,Hours
+res-X1LNU5KK,Cloud Dataproc,us-east1,7.309642958462582,GB
+res-IUHELOPE,Kubernetes Engine,us-central1,3.515625,Hours
+res-1J9NB1YD,AI Platform,australia-southeast1,7.805111909811493,Hours
+res-J4Q4WQCN,Cloud Storage,asia-east1,2.3290066489575025,Requests
+res-L8NU3JXW,Pub/Sub,asia-east1,3.969902089396854,Requests
+res-9ZHF4QCE,Cloud Endpoints,europe-north1,1.2420865501434222,Requests
+res-C7Q1K5Q8,Pub/Sub,us-west1,1.2187440265506593,Requests
+res-EVJ09YOW,Container Registry,europe-west1,2.4902391330146476,GB
+res-DCKJEF1X,Cloud CDN,asia-northeast1,8.889350567213189,Requests
+res-4NZZD9YJ,Cloud Storage,asia-southeast1,9.723209350075022,GB
+res-E84XFGZ8,AI Platform,europe-west3,7.780238194984738,Hours
+res-I66UDVD3,Cloud Armor,europe-north1,7.97043577211409,GB
+res-DYPURO0P,Cloud SQL,us-east1,3.9777390141870983,Requests
+res-N1Q1Z73E,Cloud Build,asia-southeast1,4.100240755743507,GB
+res-LWK6DJPU,Dataflow,australia-southeast1,6.658733290709283,Hours
